@@ -6,6 +6,7 @@ echo "Building for $SFOS_VERSION"
 
 echo "Adding \"*\" as safe directory in git..."
 git config --global --add safe.directory "*"
+git config --global --add advice.detachedHead false
 
 echo "Determine Whisperfish version..."
 if [ -z "$CI_COMMIT_TAG" ]; then
