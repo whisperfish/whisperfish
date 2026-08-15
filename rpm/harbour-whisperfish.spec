@@ -231,13 +231,6 @@ export CXXFLAGS_i686_unknown_linux_gnu=$CXXFLAGS
 
 export CFLAGS="-O2 -g -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -fstack-protector --param=ssp-buffer-size=4 -Wformat -Wformat-security -fmessage-length=0"
 export CXXFLAGS=$CFLAGS
-# This avoids a malloc hang in sb2 gated calls to execvp/dup2/chdir
-# during fork/exec. It has no effect outside sb2 so doesn't hurt
-# native builds.
-# export SB2_RUST_EXECVP_SHIM="/usr/bin/env LD_PRELOAD=/usr/lib/libsb2/libsb2.so.1 /usr/bin/env"
-# export SB2_RUST_USE_REAL_EXECVP=Yes
-# export SB2_RUST_USE_REAL_FN=Yes
-# export SB2_RUST_NO_SPAWNVP=Yes
 
 # Set meego cross compilers
 export CARGO_TARGET_ARMV7_UNKNOWN_LINUX_GNUEABIHF_LINKER=armv7hl-meego-linux-gnueabi-gcc
