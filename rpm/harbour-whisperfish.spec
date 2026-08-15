@@ -4,7 +4,6 @@
 %bcond_with flame
 %bcond_with coz
 %bcond_with lto
-%bcond_with sccache
 %bcond_with tools
 %bcond_with calling
 %bcond_with diesel_instrumentation
@@ -335,15 +334,6 @@ BINS="--bin harbour-whisperfish"
 export TMPDIR=${TMPDIR:-"$PWD/.tmp"}
 mkdir -p $TMPDIR
 
-%if %{with sccache}
-%ifnarch %ix86
-export RUSTC_WRAPPER=sccache
-sccache --stop-server || :
-sccache --start-server
-sccache -s
-%endif
-%endif
-
 cargo build \
           --release \
           --no-default-features \
@@ -351,11 +341,6 @@ cargo build \
           --features $FEATURES \
           $OFFLINE \
           %nil
-
-%if %{with sccache}
-sccache -s
-sccache --stop-server || :
-%endif
 
 lrelease -idbased translations/*.ts
 

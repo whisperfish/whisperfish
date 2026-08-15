@@ -51,23 +51,6 @@ git status
 
 rm -rf RPMS
 
-# Set this for sccache.  Sccache is testing out compilers, and host-cc fails here.
-TMPDIR2="$TMPDIR"
-export TMPDIR="$PWD/tmp/"
-mkdir "$TMPDIR"
-
-echo "Configure sccache..."
-mkdir -p ~/.config/sccache
-cat > ~/.config/sccache/config << EOF
-[cache.s3]
-bucket = "$SCCACHE_BUCKET"
-endpoint = "$SCCACHE_ENDPOINT"
-region = "auto"
-use_ssl = false
-key_prefix = "$SCCACHE_S3_KEY_PREFIX"
-no_credentials = false
-EOF
-
 # Build vendored / --offline
 # These files come from the vendored CI job.
 mv "$CI_PROJECT_DIR/vendor.tar.xz" "$CI_PROJECT_DIR/vendor.toml" rpm/
@@ -92,11 +75,8 @@ mb2 -t "SailfishOS-$SFOS_VERSION-$MER_ARCH" --no-snapshot=force build \
     --without git \
     --with vendor \
     --with lto \
-    --with sccache \
     $FEATURES
 
-rm -rf "$TMPDIR"
-export TMPDIR="$TMPDIR2"
 
 [ "$(ls -A RPMS/*.rpm)" ] || exit 1
 
