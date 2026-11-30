@@ -626,7 +626,7 @@
         <location filename="../qml/pages/MainPage.qml" line="86"/>
         <source>New conversation</source>
         <extracomment>Whisperfish main menu item: start a conversation by username/QR</extracomment>
-        <translation type="unfinished">Unterhaltung wird erstellt</translation>
+        <translation>Unterhaltung erstellen</translation>
     </message>
     <message id="whisperfish-settings-menu">
         <location filename="../qml/pages/MainPage.qml" line="107"/>
@@ -1269,7 +1269,7 @@ Settings page share contacts</extracomment>
         <source>Signal has requested an additional captcha from you. Complete the captcha in order to restore the ability to send messages.</source>
         <oldsource>Signal has requested additional capcha from you. Continue the captcha in order to restore ability to send messages.</oldsource>
         <extracomment>Signal has requested additional captcha description</extracomment>
-        <translation type="unfinished">Signal hat ein zusätzliches Capcha angefordert. Löse dieses Captcha, um wieder Nachrichten senden zu können.</translation>
+        <translation>Signal hat ein zusätzliches Captcha angefordert. Löse dieses Captcha, um wieder Nachrichten senden zu können.</translation>
     </message>
     <message id="whisperfish-captcha-requested-try-again">
         <location filename="../qml/pages/ProofSubmitPage.qml" line="45"/>
@@ -1445,7 +1445,7 @@ Settings page share contacts</extracomment>
         <source>Resize images larger than 4096 pixels in width or height or 3.0MB in size. Increases data usage over standard quality.</source>
         <oldsource>Resize images larger than 4096 pixels in width or height or 3.0MB in size. Using this increases data usage.</oldsource>
         <extracomment>Settings page, high attachment quality description</extracomment>
-        <translation type="unfinished">Anpassen von Bildern mit mehr als 4096 Pixel in Breite oder Höhe oder mehr als 3,0MB in Größe. Hierdurch erhöht sich das Datenvolumen.</translation>
+        <translation>Anpassen von Bildern mit mehr als 4096 Pixeln in Breite oder Höhe oder mehr als 3,0 MB in Größe. Hierdurch erhöht sich der Datenverbrauch.</translation>
     </message>
     <message id="whisperfish-settings-attachment-quality-standard-text">
         <location filename="../qml/pages/Settings.qml" line="230"/>
@@ -1470,7 +1470,7 @@ Settings page share contacts</extracomment>
         <source>Resize images larger than 2048 pixels in width or height or 1.0MB in size. Recommended for low memory devices or for minimizing data usage.</source>
         <oldsource>Resize images larger than 2048 pixels in width or height or 1.0MB in size. Recommened for low memory devices or minimizing data usage.</oldsource>
         <extracomment>Settings page, low attachment quality description</extracomment>
-        <translation type="unfinished">Anpassen von Bildern mit mehr als 2048 Pixeln in Breite oder Höhe oder 1.0 MB in Größe. Empfohlen für Geräte mit wenig Speicher oder um den Datenverkehr zu minimieren.</translation>
+        <translation>Anpassen von Bildern mit mehr als 2048 Pixeln in Breite oder Höhe oder 1,0 MB in Größe. Empfohlen für Geräte mit wenig Speicher, oder um den Datenverbrauch zu minimieren.</translation>
     </message>
     <message id="whisperfish-settings-save-attachments">
         <location filename="../qml/pages/Settings.qml" line="254"/>
@@ -2136,7 +2136,7 @@ Settings page share contacts</extracomment>
         <location filename="../qml/pages/Settings.qml" line="643"/>
         <source>Incompatible with Signal iOS</source>
         <extracomment>Short warning note that the voice note is being recorded in Opus format</extracomment>
-        <translation type="unfinished">Nicht kompatibel mit Signal iOS</translation>
+        <translation>Nicht kompatibel mit Signal für iOS</translation>
     </message>
     <message id="whisperfish-chat-input-attachment-label" numerus="yes">
         <location filename="../qml/components/ChatTextInput.qml" line="303"/>
@@ -2554,13 +2554,13 @@ Settings page share contacts</extracomment>
         <location filename="../qml/delegates/ServiceMessageDelegate.qml" line="245"/>
         <source>Group was terminated by %1</source>
         <extracomment>Group change: group was terminated by someone else (%1)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Gruppe wurde beendet von %1</translation>
     </message>
     <message id="whisperfish-service-message-group-self-termination">
         <location filename="../qml/delegates/ServiceMessageDelegate.qml" line="248"/>
         <source>You terminated the group</source>
         <extracomment>Group change: group was terminated by the user</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Du hast die Gruppe beendet</translation>
     </message>
     <message id="whisperfish-service-message-group-change-title">
         <location filename="../qml/delegates/ServiceMessageDelegate.qml" line="252"/>
@@ -2838,7 +2838,7 @@ Settings page share contacts</extracomment>
         <source>Do you want to register Whisperfish as primariy device or link it as secondary device to an existing Signal app?</source>
         <oldsource>Do you want to register whisperfish as primariy device or link it as secondary device to an existing signal app?</oldsource>
         <extracomment>registration type prompt text</extracomment>
-        <translation type="unfinished">Willst du Whisperfish als primäres Gerät registrieren oder als sekundäres Gerät mit einer bestehenden Signal-App verknüpfen?</translation>
+        <translation>Möchtest du Whisperfish als primäres Gerät registrieren oder als sekundäres Gerät mit einer bestehenden Signal-App verknüpfen?</translation>
     </message>
     <message id="whisperfish-register-primary-button-label">
         <location filename="../qml/pages/SetupRegistrationTypePage.qml" line="50"/>
@@ -2957,19 +2957,19 @@ Settings page share contacts</extracomment>
         <source>New conversation</source>
         <oldsource>Creating conversation</oldsource>
         <extracomment>Page header title when a new conversation is being created</extracomment>
-        <translation type="obsolete">Unterhaltung wird erstellt</translation>
+        <translation type="obsolete">Unterhaltung erstellen</translation>
     </message>
     <message id="whisperfish-creating-conversation-description">
         <location filename="../qml/pages/CreateConversationPage.qml" line="157"/>
         <source>Creating conversation</source>
         <extracomment>Repeat of the title in the header description when a name is known</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Unterhaltung wird erstellt</translation>
     </message>
     <message id="whisperfish-username-instructions">
         <location filename="../qml/pages/CreateConversationPage.qml" line="170"/>
         <source>Enter a Signal username (like johndoe.99) or paste a signal.me link to start a conversation. You can also scan a QR code from the pull-down menu.</source>
         <extracomment>Instructional text on the empty create-conversation page</extracomment>
-        <translation type="unfinished">Gib einen Benutzernamen (z. B. johndoe.99) oder einen signal.me-Link ein um eine Konversation zu starten. Du kannst auch einen QR-Code vom Pull-Down Menü scannen.</translation>
+        <translation>Gib einen Benutzernamen (z. B. johndoe.99) oder einen signal.me-Link ein, um eine Konversation zu starten. Du kannst auch einen QR-Code vom Pull-Down-Menü scannen.</translation>
     </message>
     <message id="whisperfish-username-query-placeholder">
         <location filename="../qml/pages/CreateConversationPage.qml" line="179"/>
@@ -3241,7 +3241,7 @@ Settings page share contacts</extracomment>
         <location filename="../qml/pages/UsernameQrScannerPage.qml" line="26"/>
         <source>Scan username link</source>
         <extracomment>QR scanner page title</extracomment>
-        <translation type="unfinished">Benutzernamen-Link scannen</translation>
+        <translation>Benutzernamen-Link scannen</translation>
     </message>
     <message id="whisperfish-username-qr-camera-starting">
         <location filename="../qml/pages/UsernameQrScannerPage.qml" line="77"/>
