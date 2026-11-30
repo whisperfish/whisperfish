@@ -51,9 +51,9 @@
         <location filename="../qml/components/ConversationPageHeader.qml" line="81"/>
         <source>%1 and %n others are typing</source>
         <extracomment>Text shown when three or more persons are typing</extracomment>
-        <translation type="unfinished">
+        <translation>
+            <numerusform>%1 en %n andere schrijven</numerusform>
             <numerusform>%1 en %n anderen schrijven</numerusform>
-            <numerusform></numerusform>
         </translation>
     </message>
     <message id="whisperfish-session-note-to-self">
@@ -212,7 +212,7 @@
         <location filename="../qml/pages/MainPage.qml" line="212"/>
         <source>No matching conversations</source>
         <extracomment>No conversations matched the search text</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Geen overeenkomende gesprekken</translation>
     </message>
     <message id="whisperfish-session-section-pinned">
         <location filename="../qml/pages/MainPage.qml" line="236"/>
@@ -596,7 +596,7 @@
         <location filename="../qml/pages/MainPage.qml" line="342"/>
         <source>Search conversations</source>
         <extracomment>Placeholder for the conversation search field</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Gesprekken zoeken</translation>
     </message>
     <message id="whisperfish-update-reminder-summary">
         <location filename="../qml/pages/MainPage.qml" line="504"/>
@@ -990,7 +990,7 @@
         <location filename="../qml/pages/NewMessage.qml" line="120"/>
         <source>Recipient</source>
         <extracomment>Summary of all selected recipients, e.g. &quot;Bob, Jane, 75553243&quot;</extracomment>
-        <translation type="unfinished">Ontvanger</translation>
+        <translation>Ontvanger</translation>
     </message>
     <message id="whisperfish-group-name-label">
         <location filename="../qml/pages/NewGroup.qml" line="49"/>
@@ -1026,7 +1026,7 @@
         <location filename="../qml/pages/NewGroup.qml" line="75"/>
         <source>Members</source>
         <extracomment>Summary of all selected recipients, e.g. &quot;Bob, Jane, 75553243&quot;</extracomment>
-        <translation type="unfinished">Leden</translation>
+        <translation>Leden</translation>
     </message>
     <message id="whisperfish-error-invalid-group-name">
         <location filename="../qml/pages/NewGroup.qml" line="112"/>
@@ -2954,7 +2954,7 @@ Settings page share contacts</extracomment>
         <location filename="../qml/pages/CreateConversationPage.qml" line="153"/>
         <source>New conversation</source>
         <extracomment>Page header title when a new conversation is being created</extracomment>
-        <translation type="unfinished">Nieuw gesprek</translation>
+        <translation>Nieuw gesprek</translation>
     </message>
     <message id="whisperfish-creating-conversation-title">
         <source>New conversation</source>
