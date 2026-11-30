@@ -321,103 +321,103 @@
         <translation>Μεταφραστές Γερμανικών</translation>
     </message>
     <message id="whisperfish-translators-fr">
-        <location filename="../qml/pages/About.qml" line="304"/>
+        <location filename="../qml/pages/About.qml" line="305"/>
         <source>French translators</source>
         <extracomment>French (fr) language about page translation section</extracomment>
         <translation>Μεταφραστές Γαλλικών</translation>
     </message>
     <message id="whisperfish-translators-fi">
-        <location filename="../qml/pages/About.qml" line="328"/>
+        <location filename="../qml/pages/About.qml" line="329"/>
         <source>Finnish translators</source>
         <extracomment>Finnish (fi) language about page translation section</extracomment>
         <translation>Μεταφραστές Φινλανδικών</translation>
     </message>
     <message id="whisperfish-translators-sl">
-        <location filename="../qml/pages/About.qml" line="351"/>
+        <location filename="../qml/pages/About.qml" line="352"/>
         <source>Slovenian translators</source>
         <extracomment>Slovenian (sl) language about page translation section</extracomment>
         <translation>Μεταφραστές Σλοβένικων</translation>
     </message>
     <message id="whisperfish-translators-sv">
-        <location filename="../qml/pages/About.qml" line="367"/>
+        <location filename="../qml/pages/About.qml" line="368"/>
         <source>Swedish translators</source>
         <extracomment>Swedish (sv) language about page translation section</extracomment>
         <translation>Μεταφραστές Σουηδικών</translation>
     </message>
     <message id="whisperfish-translators-pl">
-        <location filename="../qml/pages/About.qml" line="387"/>
+        <location filename="../qml/pages/About.qml" line="388"/>
         <source>Polish translators</source>
         <extracomment>Polish (pl) language about page translation section</extracomment>
         <translation>Μεταφραστές Πολωνικών</translation>
     </message>
     <message id="whisperfish-translators-zh_CN">
-        <location filename="../qml/pages/About.qml" line="409"/>
+        <location filename="../qml/pages/About.qml" line="410"/>
         <source>Chinese (Simplified) translators</source>
         <extracomment>Chinese (Simplified) (zh_CN) language about page translation section</extracomment>
         <translation>Μεταφραστές Κινέζικων (απλοποιημένων)</translation>
     </message>
     <message id="whisperfish-translators-hu">
-        <location filename="../qml/pages/About.qml" line="430"/>
+        <location filename="../qml/pages/About.qml" line="431"/>
         <source>Hungarian translators</source>
         <extracomment>Hungarian (hu) language about page translation section</extracomment>
         <translation>Μεταφραστές Ουγγαρέζικων</translation>
     </message>
     <message id="whisperfish-translators-pt_PT">
-        <location filename="../qml/pages/About.qml" line="449"/>
+        <location filename="../qml/pages/About.qml" line="450"/>
         <source>Portuguese (Portugal) translators</source>
         <extracomment>Portuguese (Portugal) (pt_PT) language about page translation section</extracomment>
         <translation>Μεταφραστές Πορτογαλικών</translation>
     </message>
     <message id="whisperfish-translators-cs">
-        <location filename="../qml/pages/About.qml" line="468"/>
+        <location filename="../qml/pages/About.qml" line="469"/>
         <source>Czech translators</source>
         <extracomment>Czech (cs) language about page translation section</extracomment>
         <translation>Μεταφραστές Τσέχικων</translation>
     </message>
     <message id="whisperfish-translators-ca">
-        <location filename="../qml/pages/About.qml" line="484"/>
+        <location filename="../qml/pages/About.qml" line="485"/>
         <source>Catalan translators</source>
         <extracomment>Catalan (ca) language about page translation section</extracomment>
         <translation>Μεταφραστές Καταλανικών</translation>
     </message>
     <message id="whisperfish-translators-ru">
-        <location filename="../qml/pages/About.qml" line="501"/>
+        <location filename="../qml/pages/About.qml" line="502"/>
         <source>Russian translators</source>
         <extracomment>Russian (ru) language about page translation section</extracomment>
         <translation>Μεταφραστές Ρωσικών</translation>
     </message>
     <message id="whisperfish-translators-pt_BR">
-        <location filename="../qml/pages/About.qml" line="518"/>
+        <location filename="../qml/pages/About.qml" line="519"/>
         <source>Portuguese (Brazil) translators</source>
         <extracomment>Portuguese (Brazil) (pt_BR) language about page translation section</extracomment>
         <translation>Μεταφραστές Πορτογαλικών (Βραζιλίας)</translation>
     </message>
     <message id="whisperfish-translators-ro">
-        <location filename="../qml/pages/About.qml" line="535"/>
+        <location filename="../qml/pages/About.qml" line="536"/>
         <source>Romanian translators</source>
         <extracomment>Romanian (ro) language about page translation section</extracomment>
         <translation>Μεταφραστές Ρουμάνικων</translation>
     </message>
     <message id="whisperfish-translators-tr">
-        <location filename="../qml/pages/About.qml" line="552"/>
+        <location filename="../qml/pages/About.qml" line="553"/>
         <source>Turkish translators</source>
         <extracomment>Turkish (tr) language about page translation section</extracomment>
         <translation>Μεταφραστές Τουρκικών</translation>
     </message>
     <message id="whisperfish-translators-el">
-        <location filename="../qml/pages/About.qml" line="568"/>
+        <location filename="../qml/pages/About.qml" line="569"/>
         <source>Greek translators</source>
         <extracomment>Greek (el) language about page translation section</extracomment>
         <translation>Μεταφραστές Ελληνικών</translation>
     </message>
     <message id="whisperfish-translators-eu">
-        <location filename="../qml/pages/About.qml" line="585"/>
+        <location filename="../qml/pages/About.qml" line="586"/>
         <source>Basque translators</source>
         <extracomment>Basque (eu) language about page translation section</extracomment>
         <translation>Μεταφραστές Βασκικών</translation>
     </message>
     <message id="whisperfish-translators-es">
-        <location filename="../qml/pages/About.qml" line="601"/>
+        <location filename="../qml/pages/About.qml" line="602"/>
         <source>Spanish translators</source>
         <extracomment>Spanish (es) language about page translation section</extracomment>
         <translation>Μεταφραστές Ισπανικών</translation>
