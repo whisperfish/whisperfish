@@ -7,7 +7,7 @@
         <location filename="../qml/cover/CoverPage.qml" line="251"/>
         <source>Unknown service message</source>
         <extracomment>Placeholder for service message without message string</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Onbekend dienstbericht</translation>
     </message>
     <message id="whisperfish-session-has-attachment">
         <location filename="../qml/cover/CoverPage.qml" line="267"/>
