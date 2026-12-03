@@ -51,9 +51,9 @@
         <location filename="../qml/components/ConversationPageHeader.qml" line="81"/>
         <source>%1 and %n others are typing</source>
         <extracomment>Text shown when three or more persons are typing</extracomment>
-        <translation type="unfinished">
+        <translation>
+            <numerusform>%1 ja %n muu kirjoittavat</numerusform>
             <numerusform>%1 ja %n muuta kirjoittavat</numerusform>
-            <numerusform></numerusform>
         </translation>
     </message>
     <message id="whisperfish-session-note-to-self">
@@ -3072,7 +3072,7 @@ Settings page share contacts</extracomment>
         <location filename="../qml/pages/CreateConversationPage.qml" line="153"/>
         <source>New conversation</source>
         <extracomment>Page header title when a new conversation is being created</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Uusi keskustelu</translation>
     </message>
     <message id="whisperfish-creating-conversation-title">
         <source>New conversation</source>
@@ -3084,7 +3084,7 @@ Settings page share contacts</extracomment>
         <location filename="../qml/pages/CreateConversationPage.qml" line="157"/>
         <source>Creating conversation</source>
         <extracomment>Repeat of the title in the header description when a name is known</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Luodaan keskustelua</translation>
     </message>
     <message id="whisperfish-username-instructions">
         <location filename="../qml/pages/CreateConversationPage.qml" line="170"/>
