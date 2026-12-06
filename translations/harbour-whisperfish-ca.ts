@@ -7,7 +7,7 @@
         <location filename="../qml/cover/CoverPage.qml" line="251"/>
         <source>Unknown service message</source>
         <extracomment>Placeholder for service message without message string</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Missatge de servei desconegut</translation>
     </message>
     <message id="whisperfish-session-has-attachment">
         <location filename="../qml/cover/CoverPage.qml" line="267"/>
@@ -207,7 +207,7 @@
         <location filename="../qml/pages/MainPage.qml" line="212"/>
         <source>No matching conversations</source>
         <extracomment>No conversations matched the search text</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Cap conversa coincideix amb el text cercat</translation>
     </message>
     <message id="whisperfish-session-section-pinned">
         <location filename="../qml/pages/MainPage.qml" line="236"/>
@@ -591,7 +591,7 @@
         <location filename="../qml/pages/MainPage.qml" line="342"/>
         <source>Search conversations</source>
         <extracomment>Placeholder for the conversation search field</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Cerca converses</translation>
     </message>
     <message id="whisperfish-update-reminder-summary">
         <location filename="../qml/pages/MainPage.qml" line="504"/>
@@ -1159,7 +1159,7 @@
         <location filename="../qml/pages/SetupPasswordPage.qml" line="26"/>
         <source>Whisperfish stores identity keys, session state, and local message data encrypted on disk. The password you set is not stored anywhere and you will not be able to restore your data if you lose your password. Note: Attachments are currently stored unencrypted. You can disable storing of attachments in the Settings page.</source>
         <extracomment>Whisperfish password informational message</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Whisperfish emmagatzema claus d&apos;identitat, estat de sessions, i dades de missatges locals xifrats al disc. La contrasenya que heu configurat no està emmagatzemada en cap lloc i no podreu restaurar les vostres dades si la perdeu. Nota: Els fitxers adjunts actualment s&apos;emmagatzemen sense xifrar. Podeu desactivar l&apos;emmagatzematge de fitxers adjunts a la pàgina de configuració.</translation>
     </message>
     <message id="whisperfish-registration-message">
         <location filename="../qml/pages/RegisterPage.qml" line="20"/>
