@@ -1629,31 +1629,31 @@ Settings page share contacts</extracomment>
         <location filename="../qml/pages/Settings.qml" line="405"/>
         <source>Show the phone number of the recipient in the conversation page header.</source>
         <extracomment>Settings page, show recipient phone number in conversation view description</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Mostreu el nombre de telèfon del destinatari a la capçalera de la pàgina de la conversa.</translation>
     </message>
     <message id="whisperfish-settings-enable-autostart-description">
         <location filename="../qml/pages/Settings.qml" line="431"/>
         <source>When enabled, Whisperfish starts automatically after each boot. If storage encryption is enabled or background-mode is off, the UI will be shown, otherwise the app starts in the background.</source>
         <extracomment>Settings page enable autostart description</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Quan està habilitat, Whisperfish s&apos;inicia automàticament després de cada arrencada. Si el xifratge d&apos;emmagatzematge està habilitat o el mode de segon pla està desactivat, es mostrarà la interfície d&apos;usuari; en cas contrari, l&apos;aplicació s&apos;inicia en segon pla.</translation>
     </message>
     <message id="whisperfish-settings-auto-unlock-password-field">
         <location filename="../qml/pages/Settings.qml" line="449"/>
         <source>Unlock Password</source>
         <extracomment>Settings page autostart password field</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Desbloqueja la contrasenya</translation>
     </message>
     <message id="whisperfish-settings-save-password-button">
         <location filename="../qml/pages/Settings.qml" line="460"/>
         <source>Save password</source>
         <extracomment>Settings page save autologin password button</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Desa la contrasenya</translation>
     </message>
     <message id="whisperfish-settings-clear-password-button">
         <location filename="../qml/pages/Settings.qml" line="463"/>
         <source>clear password</source>
         <extracomment>Settings page clear autologin password button</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Esborra la contrasenya</translation>
     </message>
     <message id="whisperfish-settings-auto-unlock-password-info">
         <location filename="../qml/pages/Settings.qml" line="474"/>
