@@ -40,15 +40,15 @@
         <location filename="../qml/components/ConversationPageHeader.qml" line="77"/>
         <source>%1 and %2 are typing</source>
         <extracomment>Text shown when two persons are typing</extracomment>
-        <translation>%1 i %2 estàn escrivint</translation>
+        <translation>%1 i %2 estan escrivint</translation>
     </message>
     <message id="whisperfish-typing-3-plus" numerus="yes">
         <location filename="../qml/components/ConversationPageHeader.qml" line="81"/>
         <source>%1 and %n others are typing</source>
         <extracomment>Text shown when three or more persons are typing</extracomment>
-        <translation type="unfinished">
-            <numerusform>%1 i %n altres estàn escrivint</numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%1 i %n altre estan escrivint</numerusform>
+            <numerusform>%1 i %n altres estan escrivint</numerusform>
         </translation>
     </message>
     <message id="whisperfish-session-note-to-self">
@@ -85,7 +85,7 @@
         <source>Unmute conversation</source>
         <oldsource>Mark as unmuted</oldsource>
         <extracomment>Mark conversation as unmuted</extracomment>
-        <translation>Desmuteja la conversa</translation>
+        <translation>Habilita el so de la conversa</translation>
     </message>
     <message id="whisperfish-session-mark-muted">
         <location filename="../qml/delegates/SessionDelegate.qml" line="400"/>
@@ -146,7 +146,7 @@
         <location filename="../qml/harbour-whisperfish-main.qml" line="633"/>
         <source>Failed to setup Signal client</source>
         <extracomment>Failed to setup signal client error message</extracomment>
-        <translation>Fallo al configurar el client de Signal</translation>
+        <translation>Errada al configurar el client de Signal</translation>
     </message>
     <message id="whisperfish-fatal-error-invalid-datastore">
         <location filename="../qml/harbour-whisperfish-main.qml" line="638"/>
@@ -270,7 +270,7 @@
         <source>Whisperfish is an unofficial, but advanced Signal client for Sailfish OS. Whisperfish is highly usable, but is still considered beta quality software. Make sure to update regularily! Also, check our Wiki and feel free to contribute to it! Do not ever contact the Signal developers about a Whisperfish issue, contact us instead!</source>
         <oldsource>Whisperfish is an unofficial, but advanced Signal client for Sailfish OS. Whisperfish is highly usable, but is still considered beta quality software. Make sure to update regularily! Also, check our Wiki and feel free to contribute to it! Do not ever contact the Signal developers about a Whisperfish issue, contact us instead!.</oldsource>
         <extracomment>Whisperfish description, longer version, also for Jolla Store</extracomment>
-        <translation>Whisperfish és un client no oficial, però avançat, de Signal per Sailfish OS. Whisperfish és utilitzable, però està considerat programari de qualitat en fase beta. Asegura&apos;t d&apos;actualitzar-lo regularment! També comprova la Wiki i no dubtis pas a contribuir-hi! No contacteu amb els desenvolupadors de Signal sobre problemes amb Whisperfish, si us plau contacta&apos;ns a nosaltres!.</translation>
+        <translation>Whisperfish és un client no oficial, però avançat, de Signal per Sailfish OS. Whisperfish és utilitzable, però està considerat programari de qualitat en fase beta. Asegureu-vos d&apos;actualitzar-lo regularment! També comproveu la Wiki i no dubtis pas a contribuir-hi! No contacteu amb els desenvolupadors de Signal sobre problemes amb Whisperfish, si us plau contacteu-nos a nosaltres!</translation>
     </message>
     <message id="whisperfish-build-id">
         <location filename="../qml/pages/About.qml" line="78"/>
@@ -348,7 +348,7 @@
         <location filename="../qml/pages/About.qml" line="388"/>
         <source>Polish translators</source>
         <extracomment>Polish (pl) language about page translation section</extracomment>
-        <translation>Traductors del polonès</translation>
+        <translation>Traductors de polonès</translation>
     </message>
     <message id="whisperfish-translators-zh_CN">
         <location filename="../qml/pages/About.qml" line="410"/>
@@ -450,7 +450,7 @@
         <location filename="../qml/pages/About.qml" line="119"/>
         <source>Visit the Wiki</source>
         <extracomment>Visit the Wiki button, tapping links to the Whisperfish Wiki</extracomment>
-        <translation>Visita la Vikipèdia</translation>
+        <translation>Visita la Viquipèdia</translation>
     </message>
     <message id="whisperfish-extra-copyright">
         <location filename="../qml/pages/About.qml" line="151"/>
@@ -985,7 +985,7 @@
         <location filename="../qml/pages/NewMessage.qml" line="120"/>
         <source>Recipient</source>
         <extracomment>Summary of all selected recipients, e.g. &quot;Bob, Jane, 75553243&quot;</extracomment>
-        <translation type="unfinished">Destinatari</translation>
+        <translation>Destinataris</translation>
     </message>
     <message id="whisperfish-new-group-title">
         <location filename="../qml/pages/NewGroup.qml" line="40"/>
@@ -1320,14 +1320,14 @@ Settings page share contacts</extracomment>
         <location filename="../qml/pages/Settings.qml" line="50"/>
         <source>Reconnect</source>
         <extracomment>Reconnect menu</extracomment>
-        <translation type="unfinished">Reconnecta</translation>
+        <translation>Torna a connectar</translation>
     </message>
     <message id="whisperfish-settings-title">
         <location filename="../qml/pages/Settings.qml" line="77"/>
         <source>Settings</source>
         <oldsource>Whisperfish Settings</oldsource>
         <extracomment>Settings page title</extracomment>
-        <translation type="unfinished">Configuració</translation>
+        <translation>Paràmetres</translation>
     </message>
     <message id="whisperfish-settings-general-section">
         <location filename="../qml/pages/Settings.qml" line="103"/>
@@ -2185,8 +2185,8 @@ Settings page share contacts</extracomment>
         <oldsource>%1 week(s)</oldsource>
         <extracomment>Expiring message timeout in weeks. Used in whisperfish-service-message-expiry-update-[self|peer]</extracomment>
         <translation>
-            <numerusform>%n cap de setmana</numerusform>
-            <numerusform>%n caps de setmana</numerusform>
+            <numerusform>%n setmana</numerusform>
+            <numerusform>%n setmanes</numerusform>
         </translation>
     </message>
     <message id="whisperfish-service-message-expiry-in-days" numerus="yes">
@@ -2432,7 +2432,7 @@ Settings page share contacts</extracomment>
         <location filename="../qml/delegates/ServiceMessageDelegate.qml" line="291"/>
         <source>You missed a video call from %1.</source>
         <extracomment>Service message, %1 is a name</extracomment>
-        <translation>Heu perdut una trucada de veu de %1.</translation>
+        <translation>Heu perdut una vídeo trucada de %1.</translation>
     </message>
     <message id="whisperfish-service-message-missed-call-video-peer">
         <location filename="../qml/delegates/ServiceMessageDelegate.qml" line="294"/>
@@ -2826,7 +2826,7 @@ Settings page share contacts</extracomment>
         <location filename="../qml/pages/TestCaptchaPage.qml" line="84"/>
         <source>You can use this page to test the Whisperfish captcha challenge integration</source>
         <extracomment>Captcha test page description</extracomment>
-        <translation>Podeu utilitzar aquesta pàgina per provar la integració del repte CAPTCHA a Whisperfish</translation>
+        <translation>Podeu utilitzar aquesta pàgina per provar la integració del repte captcha a Whisperfish</translation>
     </message>
     <message id="whisperfish-captcha-test-success">
         <location filename="../qml/pages/TestCaptchaPage.qml" line="56"/>
@@ -3021,46 +3021,46 @@ Settings page share contacts</extracomment>
         <location filename="../qml/pages/RenameDevicePage.qml" line="30"/>
         <source>New device name</source>
         <extracomment>Short description for rename device input field</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Canvia el nom del dispositiu</translation>
     </message>
     <message id="whisperfish-rename-device-input-desc">
         <location filename="../qml/pages/RenameDevicePage.qml" line="33"/>
         <source>Rename device &quot;%1&quot;</source>
         <extracomment>Description for rename device input field</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Canvia el nom del dispositiu «%1»</translation>
     </message>
     <message id="whisperfish-search-title">
         <location filename="../qml/pages/SearchPage.qml" line="46"/>
         <source>Message search</source>
         <extracomment>Search page title</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Cerca missatge</translation>
     </message>
     <message id="whisperfish-search-field-label">
         <location filename="../qml/pages/SearchPage.qml" line="77"/>
         <source>Search messages by text</source>
         <extracomment>Search field default text</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Cerca missatges per text</translation>
     </message>
     <message id="whisperfish-search-field-desc" numerus="yes">
         <location filename="../qml/pages/SearchPage.qml" line="80"/>
         <source>%n match(es)</source>
         <extracomment>Search field description</extracomment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n coincidència</numerusform>
+            <numerusform>%n coincidències</numerusform>
         </translation>
     </message>
     <message id="whisperfish-search-select-session">
         <location filename="../qml/pages/SearchPage.qml" line="120"/>
         <source>Search from conversation</source>
         <extracomment>Search page, select session to search from, or all</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Cerca a la conversa</translation>
     </message>
     <message id="whisperfish-search-from-all">
         <location filename="../qml/pages/SearchPage.qml" line="126"/>
         <source>All conversations</source>
         <extracomment>Search page, search from all conversations</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Totes les converses</translation>
     </message>
     <message id="whisperfish-search-results-label">
         <location filename="../qml/pages/SearchPage.qml" line="270"/>
@@ -3072,13 +3072,13 @@ Settings page share contacts</extracomment>
         <location filename="../qml/pages/UsernameQrScannerPage.qml" line="26"/>
         <source>Scan username link</source>
         <extracomment>QR scanner page title</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Escaneja l&apos;enllaç al nom d&apos;usuari</translation>
     </message>
     <message id="whisperfish-username-qr-camera-starting">
         <location filename="../qml/pages/UsernameQrScannerPage.qml" line="77"/>
         <source>Starting camera…</source>
         <extracomment>Hint shown while the camera is starting up</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>S&apos;està iniciant la càmera…</translation>
     </message>
 </context>
 </TS>
