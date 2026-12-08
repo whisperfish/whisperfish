@@ -7,7 +7,7 @@
         <location filename="../qml/cover/CoverPage.qml" line="251"/>
         <source>Unknown service message</source>
         <extracomment>Placeholder for service message without message string</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Okänt tjänstemeddelande</translation>
     </message>
     <message id="whisperfish-session-has-attachment">
         <location filename="../qml/cover/CoverPage.qml" line="267"/>
@@ -51,9 +51,9 @@
         <location filename="../qml/components/ConversationPageHeader.qml" line="81"/>
         <source>%1 and %n others are typing</source>
         <extracomment>Text shown when three or more persons are typing</extracomment>
-        <translation type="unfinished">
+        <translation>
             <numerusform>%1 och %n andra skriver</numerusform>
-            <numerusform></numerusform>
+            <numerusform>%1 och flera %n andra skriver</numerusform>
         </translation>
     </message>
     <message id="whisperfish-session-note-to-self">
@@ -212,7 +212,7 @@
         <location filename="../qml/pages/MainPage.qml" line="212"/>
         <source>No matching conversations</source>
         <extracomment>No conversations matched the search text</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Inga matchande konversationer</translation>
     </message>
     <message id="whisperfish-session-section-pinned">
         <location filename="../qml/pages/MainPage.qml" line="236"/>
@@ -711,7 +711,7 @@
         <location filename="../qml/pages/MainPage.qml" line="342"/>
         <source>Search conversations</source>
         <extracomment>Placeholder for the conversation search field</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Sök konversationer</translation>
     </message>
     <message id="whisperfish-update-reminder-summary">
         <location filename="../qml/pages/MainPage.qml" line="504"/>
@@ -1105,7 +1105,7 @@
         <location filename="../qml/pages/NewMessage.qml" line="120"/>
         <source>Recipient</source>
         <extracomment>Summary of all selected recipients, e.g. &quot;Bob, Jane, 75553243&quot;</extracomment>
-        <translation type="unfinished">Mottagare</translation>
+        <translation>Mottagare</translation>
     </message>
     <message id="whisperfish-new-group-title">
         <location filename="../qml/pages/NewGroup.qml" line="40"/>
@@ -1135,7 +1135,7 @@
         <location filename="../qml/pages/NewGroup.qml" line="75"/>
         <source>Members</source>
         <extracomment>Summary of all selected recipients, e.g. &quot;Bob, Jane, 75553243&quot;</extracomment>
-        <translation type="unfinished">Medlemmarna</translation>
+        <translation>Medlemmar</translation>
     </message>
     <message id="whisperfish-new-message-recipient">
         <location filename="../qml/pages/NewMessage.qml" line="116"/>
@@ -1385,7 +1385,7 @@ Settings page share contacts</extracomment>
         <source>Signal has requested an additional captcha from you. Complete the captcha in order to restore the ability to send messages.</source>
         <oldsource>Signal has requested additional capcha from you. Continue the captcha in order to restore ability to send messages.</oldsource>
         <extracomment>Signal has requested additional captcha description</extracomment>
-        <translation type="unfinished">Signal kräver ytterligare en Captcha-verifiering. Slutför verifieringen för att låsa upp meddelandefunktionen.</translation>
+        <translation>Signal har begärt att du löser ytterligare en captcha. Lös captchan för att återfå möjligheten att skicka meddelanden.</translation>
     </message>
     <message id="whisperfish-captcha-requested-try-again">
         <location filename="../qml/pages/ProofSubmitPage.qml" line="45"/>
@@ -1561,7 +1561,7 @@ Settings page share contacts</extracomment>
         <source>Resize images larger than 4096 pixels in width or height or 3.0MB in size. Increases data usage over standard quality.</source>
         <oldsource>Resize images larger than 4096 pixels in width or height or 3.0MB in size. Using this increases data usage.</oldsource>
         <extracomment>Settings page, high attachment quality description</extracomment>
-        <translation type="unfinished">Förminska stora bilder (över 4096 pixlar eller 3,0MB). Denna inställning kan öka data-användning.</translation>
+        <translation>Ändra storlek på bilder som är större än 4096 pixlar på bredden eller höjden, eller som överstiger 3,0 MB. Detta ökar dataförbrukningen jämfört med standardkvalitet.</translation>
     </message>
     <message id="whisperfish-settings-attachment-quality-standard-text">
         <location filename="../qml/pages/Settings.qml" line="230"/>
@@ -1586,7 +1586,7 @@ Settings page share contacts</extracomment>
         <source>Resize images larger than 2048 pixels in width or height or 1.0MB in size. Recommended for low memory devices or for minimizing data usage.</source>
         <oldsource>Resize images larger than 2048 pixels in width or height or 1.0MB in size. Recommened for low memory devices or minimizing data usage.</oldsource>
         <extracomment>Settings page, low attachment quality description</extracomment>
-        <translation type="unfinished">Förminska stora bilder (över 2048 pixlar eller 1,0MB). Rekommenderas för enheter med lågt minne eller för att minimera dataförbrukning.</translation>
+        <translation>Ändra storlek på bilder som är större än 2048 pixlar på bredden eller höjden, eller som är större än 1,0 MB. Rekommenderas för enheter med begränsat minne eller för att minimera dataanvändningen.</translation>
     </message>
     <message id="whisperfish-settings-save-attachments">
         <location filename="../qml/pages/Settings.qml" line="254"/>
@@ -2670,13 +2670,13 @@ Settings page share contacts</extracomment>
         <location filename="../qml/delegates/ServiceMessageDelegate.qml" line="245"/>
         <source>Group was terminated by %1</source>
         <extracomment>Group change: group was terminated by someone else (%1)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Gruppen avslutades av %1</translation>
     </message>
     <message id="whisperfish-service-message-group-self-termination">
         <location filename="../qml/delegates/ServiceMessageDelegate.qml" line="248"/>
         <source>You terminated the group</source>
         <extracomment>Group change: group was terminated by the user</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Du avslutade gruppen</translation>
     </message>
     <message id="whisperfish-service-message-group-change-title">
         <location filename="../qml/delegates/ServiceMessageDelegate.qml" line="252"/>
@@ -2954,7 +2954,7 @@ Settings page share contacts</extracomment>
         <source>Do you want to register Whisperfish as primariy device or link it as secondary device to an existing Signal app?</source>
         <oldsource>Do you want to register whisperfish as primariy device or link it as secondary device to an existing signal app?</oldsource>
         <extracomment>registration type prompt text</extracomment>
-        <translation type="unfinished">Vill du registrera Whisperfish som primär enhet eller länka den som sekundär enhet till ett befintligt Signal-konto?</translation>
+        <translation>Vill du registrera Whisperfish som primär enhet eller koppla den som sekundär enhet till en befintlig Signal-app?</translation>
     </message>
     <message id="whisperfish-register-primary-button-label">
         <location filename="../qml/pages/SetupRegistrationTypePage.qml" line="50"/>
@@ -3067,7 +3067,7 @@ Settings page share contacts</extracomment>
         <location filename="../qml/pages/CreateConversationPage.qml" line="153"/>
         <source>New conversation</source>
         <extracomment>Page header title when a new conversation is being created</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Ny konversation</translation>
     </message>
     <message id="whisperfish-creating-conversation-title">
         <source>New conversation</source>
@@ -3079,7 +3079,7 @@ Settings page share contacts</extracomment>
         <location filename="../qml/pages/CreateConversationPage.qml" line="157"/>
         <source>Creating conversation</source>
         <extracomment>Repeat of the title in the header description when a name is known</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Skapar konversation</translation>
     </message>
     <message id="whisperfish-username-instructions">
         <location filename="../qml/pages/CreateConversationPage.qml" line="170"/>
