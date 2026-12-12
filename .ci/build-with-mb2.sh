@@ -77,10 +77,19 @@ mb2 -t "SailfishOS-$SFOS_VERSION-$MER_ARCH" --no-snapshot=force build \
     --with lto \
     $FEATURES
 
-
-[ "$(ls -A RPMS/*.rpm)" ] || exit 1
+echo "Build complete"
+ls -A1 RPMS/*.rpm || exit 1
 
 # Copy everything useful back
+
+# Remove whisperfish and ringrtc related material
+# from build cache to save cpu, time and bandwidth.
+num_b="$(find target/ -type f | wc -l)"
+size_b="$(du -s target/ | awk '{print $1}')"
+find target/ \( -name "*whisperfish*" -o -name "*ringrtc*" \) -exec rm {} -rf \; 2>/dev/null || :
+num_a="$(find target/ -type f | wc -l)"
+size_a="$(du -s target/ | awk '{print $1}')"
+echo "target/ cleanup: $((num_a - num_b)) files, $((size_a - size_b))kB"
 
 echo "Moving target to cache..."
 sudo mv target "$CI_PROJECT_DIR/target"
