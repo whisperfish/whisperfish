@@ -392,43 +392,43 @@
         <translation>Übersetzer für Katalan</translation>
     </message>
     <message id="whisperfish-translators-ru">
-        <location filename="../qml/pages/About.qml" line="502"/>
+        <location filename="../qml/pages/About.qml" line="503"/>
         <source>Russian translators</source>
         <extracomment>Russian (ru) language about page translation section</extracomment>
         <translation>Übersetzer für Russisch</translation>
     </message>
     <message id="whisperfish-translators-pt_BR">
-        <location filename="../qml/pages/About.qml" line="519"/>
+        <location filename="../qml/pages/About.qml" line="520"/>
         <source>Portuguese (Brazil) translators</source>
         <extracomment>Portuguese (Brazil) (pt_BR) language about page translation section</extracomment>
         <translation>Übersetzer ins Portugiesische (Brasilien)</translation>
     </message>
     <message id="whisperfish-translators-ro">
-        <location filename="../qml/pages/About.qml" line="536"/>
+        <location filename="../qml/pages/About.qml" line="537"/>
         <source>Romanian translators</source>
         <extracomment>Romanian (ro) language about page translation section</extracomment>
         <translation>Übersetzer für Rumänisch</translation>
     </message>
     <message id="whisperfish-translators-tr">
-        <location filename="../qml/pages/About.qml" line="553"/>
+        <location filename="../qml/pages/About.qml" line="554"/>
         <source>Turkish translators</source>
         <extracomment>Turkish (tr) language about page translation section</extracomment>
         <translation>Übersetzer für Türkisch</translation>
     </message>
     <message id="whisperfish-translators-el">
-        <location filename="../qml/pages/About.qml" line="569"/>
+        <location filename="../qml/pages/About.qml" line="570"/>
         <source>Greek translators</source>
         <extracomment>Greek (el) language about page translation section</extracomment>
         <translation>Übersetzer für Griechisch</translation>
     </message>
     <message id="whisperfish-translators-eu">
-        <location filename="../qml/pages/About.qml" line="586"/>
+        <location filename="../qml/pages/About.qml" line="587"/>
         <source>Basque translators</source>
         <extracomment>Basque (eu) language about page translation section</extracomment>
         <translation>Übersetzer ins Baskische</translation>
     </message>
     <message id="whisperfish-translators-es">
-        <location filename="../qml/pages/About.qml" line="602"/>
+        <location filename="../qml/pages/About.qml" line="603"/>
         <source>Spanish translators</source>
         <extracomment>Spanish (es) language about page translation section</extracomment>
         <translation>Übersetzer für Spanisch</translation>
