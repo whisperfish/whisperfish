@@ -338,8 +338,8 @@ Page {
                     "Matti Viljanen" + "\n" +
                     "J. Lavoie" + "\n" +
                     "Tuomas F Nyqvist" + "\n" +
-                    "jmcwine" + "\n" +
                     "Elmeri Länsiharju" + "\n" +
+                    "jmcwine" + "\n" +
                     "Alexander Schlarb" + "\n" +
                     "Ricky Tigg" + "\n" +
                     "carlosgonz"
@@ -491,6 +491,7 @@ Page {
                 horizontalAlignment: TextEdit.Center
                 readOnly: true
                 text: {
+                    "Carles Ferrando Garcia" + "\n" +
                     "Jaume" + "\n" +
                     "Marc"
                 }
