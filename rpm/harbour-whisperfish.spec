@@ -351,8 +351,7 @@ sccache -s
 %endif
 %endif
 
-cargo build --jobs %{?jobs:%jobs}%{!?jobs:1} \
-          -v \
+cargo build \
           --release \
           --no-default-features \
           $BINS \
