@@ -1,10 +1,11 @@
 variables: &variables
-  SFOS_VERSION: 5.0.0.43
-  RUST_VERSION: 1.89.0
+  SFOS_VERSION: 5.2.0.15
+  RUST_VERSION: 1.95.0
   GIT_FETCH_EXTRA_FLAGS: --tags
   RUST_BACKTRACE: full
   # Output dir for the webrtc artifacts
   OUTPUT_DIR: $CI_PROJECT_DIR/ringrtc/322/x86_64-unknown-linux-gnu/
+  SAILO_RS_IMAGE: latest
 
 include:
   # Awesome OpenRepos script by @nobodyinperson/Yann Büchau
@@ -43,7 +44,7 @@ stages:
 # that, so a cache produced by a different image version silently breaks the
 # build.  Do not share these caches across SFOS_VERSION values.
 .build-sailfishos: &build-sailfishos
-  image: registry.gitlab.com/whisperfish/sailo-rs/rust-$MER_ARCH-$SFOS_VERSION:latest
+  image: registry.gitlab.com/whisperfish/sailo-rs/rust-$MER_ARCH-$SFOS_VERSION:$SAILO_RS_IMAGE
   stage: build
   needs:
     - prep:host:vendor-tar-gz:stable
@@ -75,7 +76,7 @@ build:sf:latest:armv7hl:
     - when: on_success
   cache:
     <<: *sfos-cache
-    key: target-armv7hl-$SFOS_VERSION
+    key: target-armv7hl-$SFOS_VERSION-$SAILO_RS_IMAGE
   script:
     - ./fetch-webrtc.sh armv7hl
     - .ci/unpack-vendor.sh
@@ -92,7 +93,7 @@ build:sf:latest:i486:
     - when: on_success
   cache:
     <<: *sfos-cache
-    key: target-i486-$SFOS_VERSION
+    key: target-i486-$SFOS_VERSION-$SAILO_RS_IMAGE
   script:
     - ./fetch-webrtc.sh i486
     - .ci/unpack-vendor.sh
@@ -109,7 +110,7 @@ build:sf:latest:aarch64:
     - when: on_success
   cache:
     <<: *sfos-cache
-    key: target-aarch64-$SFOS_VERSION
+    key: target-aarch64-$SFOS_VERSION-$SAILO_RS_IMAGE
   script:
     - ./fetch-webrtc.sh aarch64
     - .ci/unpack-vendor.sh
@@ -127,7 +128,7 @@ build:harbour:latest:armv7hl:
     - when: on_success
   cache:
     <<: *sfos-cache
-    key: target-armv7hl-$SFOS_VERSION
+    key: target-armv7hl-$SFOS_VERSION-$SAILO_RS_IMAGE
   script:
     # - ./fetch-webrtc.sh armv7hl
     - .ci/unpack-vendor.sh
@@ -145,7 +146,7 @@ build:harbour:latest:i486:
     - when: on_success
   cache:
     <<: *sfos-cache
-    key: target-i486-$SFOS_VERSION
+    key: target-i486-$SFOS_VERSION-$SAILO_RS_IMAGE
   script:
     # - ./fetch-webrtc.sh i486
     - .ci/unpack-vendor.sh
@@ -163,7 +164,7 @@ build:harbour:latest:aarch64:
     - when: on_success
   cache:
     <<: *sfos-cache
-    key: target-aarch64-$SFOS_VERSION
+    key: target-aarch64-$SFOS_VERSION-$SAILO_RS_IMAGE
   script:
     # - ./fetch-webrtc.sh aarch64
     - .ci/unpack-vendor.sh

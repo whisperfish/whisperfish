@@ -6,6 +6,7 @@ echo "Building for $SFOS_VERSION"
 
 echo "Adding \"*\" as safe directory in git..."
 git config --global --add safe.directory "*"
+git config --global --add advice.detachedHead false
 
 echo "Determine Whisperfish version..."
 if [ -z "$CI_COMMIT_TAG" ]; then
@@ -50,23 +51,6 @@ git status
 
 rm -rf RPMS
 
-# Set this for sccache.  Sccache is testing out compilers, and host-cc fails here.
-TMPDIR2="$TMPDIR"
-export TMPDIR="$PWD/tmp/"
-mkdir "$TMPDIR"
-
-echo "Configure sccache..."
-mkdir -p ~/.config/sccache
-cat > ~/.config/sccache/config << EOF
-[cache.s3]
-bucket = "$SCCACHE_BUCKET"
-endpoint = "$SCCACHE_ENDPOINT"
-region = "auto"
-use_ssl = false
-key_prefix = "$SCCACHE_S3_KEY_PREFIX"
-no_credentials = false
-EOF
-
 # Build vendored / --offline
 # These files come from the vendored CI job.
 mv "$CI_PROJECT_DIR/vendor.tar.xz" "$CI_PROJECT_DIR/vendor.toml" rpm/
@@ -82,9 +66,6 @@ else
 fi
 
 echo "Building Whisperfish for SailfishOS-$SFOS_VERSION-$MER_ARCH..."
-# The stderr filter must be line-buffered (sed -u): busybox grep block-buffers,
-# so a failing build's last output - including the actual cargo/rustc error -
-# is lost when the container is torn down at job cleanup.
 mb2 -t "SailfishOS-$SFOS_VERSION-$MER_ARCH" --no-snapshot=force build \
     --enable-debug \
     --no-check \
@@ -94,16 +75,21 @@ mb2 -t "SailfishOS-$SFOS_VERSION-$MER_ARCH" --no-snapshot=force build \
     --without git \
     --with vendor \
     --with lto \
-    --with sccache \
-    $FEATURES \
-    2> >(sed -u '/Path not found for FD/d')
+    $FEATURES
 
-rm -rf "$TMPDIR"
-export TMPDIR="$TMPDIR2"
-
-[ "$(ls -A RPMS/*.rpm)" ] || exit 1
+echo "Build complete"
+ls -A1 RPMS/*.rpm || exit 1
 
 # Copy everything useful back
+
+# Remove whisperfish and ringrtc related material
+# from build cache to save cpu, time and bandwidth.
+num_b="$(find target/ -type f | wc -l)"
+size_b="$(du -s target/ | awk '{print $1}')"
+find target/ \( -name "*whisperfish*" -o -name "*ringrtc*" \) -exec rm {} -rf \; 2>/dev/null || :
+num_a="$(find target/ -type f | wc -l)"
+size_a="$(du -s target/ | awk '{print $1}')"
+echo "target/ cleanup: $((num_a - num_b)) files, $((size_a - size_b))kB"
 
 echo "Moving target to cache..."
 sudo mv target "$CI_PROJECT_DIR/target"

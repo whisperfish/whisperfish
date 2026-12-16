@@ -4,7 +4,6 @@
 %bcond_with flame
 %bcond_with coz
 %bcond_with lto
-%bcond_with sccache
 %bcond_with tools
 %bcond_with calling
 %bcond_with diesel_instrumentation
@@ -96,9 +95,9 @@ BuildRequires:  pkgconfig(Qt5Quick)
 BuildRequires:  pkgconfig(Qt5Widgets)
 BuildRequires:  libatomic-static
 
-BuildRequires:  rust >= 1.89
-BuildRequires:  rust-std-static >= 1.89
-BuildRequires:  cargo >= 1.89
+BuildRequires:  rust >= 1.95
+BuildRequires:  rust-std-static >= 1.95
+BuildRequires:  cargo >= 1.95
 BuildRequires:  protobuf-compiler
 BuildRequires:  nemo-qml-plugin-notifications-qt5-devel
 BuildRequires:  qt5-qtwebsockets-devel
@@ -231,13 +230,6 @@ export CXXFLAGS_i686_unknown_linux_gnu=$CXXFLAGS
 
 export CFLAGS="-O2 -g -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -fstack-protector --param=ssp-buffer-size=4 -Wformat -Wformat-security -fmessage-length=0"
 export CXXFLAGS=$CFLAGS
-# This avoids a malloc hang in sb2 gated calls to execvp/dup2/chdir
-# during fork/exec. It has no effect outside sb2 so doesn't hurt
-# native builds.
-# export SB2_RUST_EXECVP_SHIM="/usr/bin/env LD_PRELOAD=/usr/lib/libsb2/libsb2.so.1 /usr/bin/env"
-# export SB2_RUST_USE_REAL_EXECVP=Yes
-# export SB2_RUST_USE_REAL_FN=Yes
-# export SB2_RUST_NO_SPAWNVP=Yes
 
 # Set meego cross compilers
 export CARGO_TARGET_ARMV7_UNKNOWN_LINUX_GNUEABIHF_LINKER=armv7hl-meego-linux-gnueabi-gcc
@@ -342,28 +334,13 @@ BINS="--bin harbour-whisperfish"
 export TMPDIR=${TMPDIR:-"$PWD/.tmp"}
 mkdir -p $TMPDIR
 
-%if %{with sccache}
-%ifnarch %ix86
-export RUSTC_WRAPPER=sccache
-sccache --stop-server || :
-sccache --start-server
-sccache -s
-%endif
-%endif
-
-cargo build --jobs %{?jobs:%jobs}%{!?jobs:1} \
-          -v \
+cargo build \
           --release \
           --no-default-features \
           $BINS \
           --features $FEATURES \
           $OFFLINE \
           %nil
-
-%if %{with sccache}
-sccache -s
-sccache --stop-server || :
-%endif
 
 lrelease -idbased translations/*.ts
 
