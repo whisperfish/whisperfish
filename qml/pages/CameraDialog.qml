@@ -13,7 +13,6 @@ Dialog {
     property string discardedFile: ""
 
     readonly property string photoPath: SettingsBridge.camera_dir
-    readonly property bool active: Qt.application.active
 
     canAccept: fileName.length > 0
 
@@ -28,7 +27,7 @@ Dialog {
 
     OrientationSensor {
         id: orientationSensor
-        active: true
+        active: Qt.application.active
         onReadingChanged: {
             if(reading.orientation === OrientationReading.LeftUp) {
                 camera.metaData.orientation = 180
@@ -168,9 +167,11 @@ Dialog {
     Camera {
         id: camera
 
-        cameraState: dialog.active && dialog.status === PageStatus.Active && !photoPreview.visible
-                     ? Camera.ActiveState
-                     : Camera.UnloadedState
+        cameraState: Qt.application.active
+                     && dialog.status === PageStatus.Active
+                     && !photoPreview.visible
+                        ? Camera.ActiveState
+                        : Camera.UnloadedState
 
         exposure.exposureMode: Camera.ExposureAuto
         flash.mode: Camera.FlashOff
