@@ -19,8 +19,8 @@ qttypes = { git = 'https://github.com/woboq/qmetaobject-rs' }
 qmetaobject = { git = 'https://github.com/woboq/qmetaobject-rs' }
 qmetaobject_impl = { git = 'https://github.com/woboq/qmetaobject-rs' }
 
-# [patch."https://github.com/whisperfish/libsignal-service-rs"]
-# libsignal-service = { path = "../libsignal-service-rs" }
+[patch."https://github.com/whisperfish/libsignal-service-rs"]
+libsignal-service = { git = "https://github.com/whisperfish//libsignal-service-rs.git", branch="whisperfork-2027" }
 
 [patch."https://github.com/signalapp/libsignal/"]
 # Signal's ringrtc depends on zkgroup, but they don't really bother bumping the tag.
@@ -30,12 +30,15 @@ qmetaobject_impl = { git = 'https://github.com/woboq/qmetaobject-rs' }
 # The source and target refs are the same URL. If we add another / in there,
 # cargo sees this as a valid patch.  Very ugly workaround.
 # https://github.com/rust-lang/cargo/issues/5478#issuecomment-1055365283
-zkgroup = { git = "https://github.com/signalapp//libsignal", tag = "v0.99.0" }
-libsignal-core = { git = "https://github.com/signalapp//libsignal", tag = "v0.99.0" }
-signal-crypto = { git = "https://github.com/signalapp//libsignal", tag = "v0.99.0" }
-libsignal-debug = { git = "https://github.com/signalapp//libsignal", tag = "v0.99.0" }
-poksho = { git = "https://github.com/signalapp//libsignal", tag = "v0.99.0" }
-libsignal-account-keys = { git = "https://github.com/signalapp//libsignal", tag = "v0.99.0" }
+libsignal-account-keys = { git = "https://github.com/signalapp//libsignal", tag = "v0.108.2" }
+libsignal-core = { git = "https://github.com/signalapp//libsignal", tag = "v0.108.2" }
+libsignal-debug = { git = "https://github.com/signalapp//libsignal", tag = "v0.108.2" }
+libsignal-net-grpc = { git = "https://github.com/signalapp//libsignal", tag = "v0.108.2" }
+libsignal-protocol = { git = "https://github.com/signalapp//libsignal", tag = "v0.108.2" }
+poksho = { git = "https://github.com/signalapp//libsignal", tag = "v0.108.2" }
+signal-crypto = { git = "https://github.com/signalapp//libsignal", tag = "v0.108.2" }
+usernames = { git = "https://github.com/signalapp//libsignal", tag = "v0.108.2" }
+zkgroup = { git = "https://github.com/signalapp//libsignal", tag = "v0.108.2" }
 
 # Smart dev mode: Compile most stuff in release mode, except for the things
 # that are actually maintained by our community

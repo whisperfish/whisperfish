@@ -99,6 +99,7 @@ BuildRequires:  rust >= 1.95
 BuildRequires:  rust-std-static >= 1.95
 BuildRequires:  cargo >= 1.95
 BuildRequires:  protobuf-compiler
+BuildRequires:  protobuf-devel
 BuildRequires:  nemo-qml-plugin-notifications-qt5-devel
 BuildRequires:  qt5-qtwebsockets-devel
 %if %{without harbour}
