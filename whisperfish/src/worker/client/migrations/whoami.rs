@@ -45,14 +45,14 @@ impl Handler<WhoAmI> for ClientActor {
                     }
                 };
 
-                tracing::info!("Retrieved ACI ({}) and PNI ({})", result.aci, result.pni);
+                tracing::info!("Retrieved ACI ({}) and PNI ({:?})", result.aci, result.pni);
 
                 config.set_aci(result.aci);
                 config.set_pni(result.pni);
                 config.write_to_file().expect("write config");
 
                 act.self_aci = Some(Aci::from(result.aci));
-                act.self_pni = Some(Pni::from(result.pni));
+                act.self_pni = result.pni.map(Pni::from);
 
                 let credentials = act
                     .credentials

@@ -260,8 +260,8 @@ impl SignalConfig {
         *self.uuid.lock().unwrap() = Some(uuid);
     }
 
-    pub fn set_pni(&self, uuid: Uuid) {
-        *self.pni.lock().unwrap() = Some(uuid);
+    pub fn set_pni(&self, uuid: Option<Uuid>) {
+        *self.pni.lock().unwrap() = uuid;
     }
 
     pub fn set_device_id(&self, id: DeviceId) {

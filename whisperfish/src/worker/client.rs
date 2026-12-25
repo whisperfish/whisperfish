@@ -3689,6 +3689,7 @@ pub struct RegisterLinkedResponse {
     pub aci_identity_key_pair: protocol::IdentityKeyPair,
     pub pni_identity_key_pair: protocol::IdentityKeyPair,
     pub profile_key: [u8; 32],
+    pub read_receipts: bool,
 }
 
 impl Handler<RegisterLinked> for ClientActor {
@@ -3768,6 +3769,7 @@ impl Handler<RegisterLinked> for ClientActor {
                                     account_entropy_pool,
                                     // XXX handle backup key
                                     ephemeral_backup_key: _,
+                                    read_receipts,
                                 },
                             ) => {
                                 let aci_identity_key_pair =
@@ -3804,6 +3806,7 @@ impl Handler<RegisterLinked> for ClientActor {
                                     aci_identity_key_pair,
                                     pni_identity_key_pair,
                                     profile_key,
+                                    read_receipts: read_receipts.unwrap_or(false),
                                 });
                             }
                         }
@@ -3820,10 +3823,12 @@ impl Handler<RegisterLinked> for ClientActor {
         Box::pin(
             registration_procedure
                 .into_actor(self)
-                .map(move |result, _act, _ctx| {
+                .map(move |result, act, _ctx| {
                     let response = result?;
+                    act.storage = Some(response.storage.clone());
+                    act.settings
+                        .set_enable_read_receipts(response.read_receipts);
                     tracing::info!("Registration successful");
-                    _act.storage = Some(response.storage.clone());
                     Ok(response)
                 }),
         )
