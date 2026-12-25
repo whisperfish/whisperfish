@@ -5,15 +5,15 @@ import QtSensors 5.0
 
 Dialog {
     id: dialog
-    objectName: "cameraDialog"
 
-    allowedOrientations: Orientation.All
     property string fileName: ""
     property string fileType: ""
     property string discardedFile: ""
 
     readonly property string photoPath: SettingsBridge.camera_dir
 
+    objectName: "cameraDialog"
+    allowedOrientations: Orientation.All
     canAccept: fileName.length > 0
 
     onRejected: delete_discarded_file()
@@ -27,7 +27,9 @@ Dialog {
 
     OrientationSensor {
         id: orientationSensor
+
         active: Qt.application.active
+
         onReadingChanged: {
             switch (reading.orientation) {
             case OrientationReading.LeftUp:
@@ -53,16 +55,19 @@ Dialog {
     // The viewfinder
     VideoOutput {
         id: captureView
-        source: camera
+
+        anchors.centerIn: parent
         width: Screen.width
         height: Screen.height
-        fillMode: VideoOutput.PreserveAspectFit
-        anchors.centerIn: parent
         z: -1
+
+        source: camera
+        fillMode: VideoOutput.PreserveAspectFit
 
         MouseArea {
             enabled: !photoPreview.visible
             anchors.fill: parent
+
             onClicked: {
                 camera.unlock()
                 camera.searchAndLock()
@@ -72,9 +77,11 @@ Dialog {
 
     Image {
         id: photoPreview
-        anchors.fill: parent
-        fillMode: Image.PreserveAspectFit
+
         visible: false
+        anchors.fill: parent
+
+        fillMode: Image.PreserveAspectFit
 
         // Obey the orientation metadata
         autoTransform: true
@@ -93,16 +100,20 @@ Dialog {
 
         IconButton {
             id: shutterButton
-            icon.source: "image://theme/icon-m-camera?" + (pressed
-                  ? Theme.highlightColor
-                  : Theme.primaryColor)
-            onClicked: camera.imageCapture.captureToLocation(photoPath + "/Photo_" + Qt.formatDateTime(new Date(), "yyyyMMdd_hhmmss") + ".jpg")
+
             anchors.horizontalCenter: parent.horizontalCenter
             enabled: camera.imageCapture.ready && photoPath.length > 0
             visible: !photoPreview.visible
+
+            icon.source: "image://theme/icon-m-camera?" + (pressed
+                         ? Theme.highlightColor
+                         : Theme.primaryColor)
+
+            onClicked: camera.imageCapture.captureToLocation(photoPath + "/Photo_" + Qt.formatDateTime(new Date(), "yyyyMMdd_hhmmss") + ".jpg")
+
             Rectangle {
                 anchors.fill: parent
-                radius: Math.min(parent.width, parent.height, width/2, height/2)
+                radius: Math.min(width/2, height/2)
                 color: Theme.rgba(Theme.primaryColor, 0.25)
                 z: -1
             }
@@ -112,9 +123,17 @@ Dialog {
 
         IconButton {
             id: previewButton
-            icon.source: "image://theme/icon-m-delete?" + (pressed
-                  ? Theme.highlightColor
-                  : Theme.primaryColor)
+
+            anchors {
+                right: parent.horizontalCenter
+                rightMargin: width / 2
+            }
+            enabled: photoPreview.visible
+            visible: enabled
+
+            icon.source: "image://theme/icon-m-delete?"
+                         + (pressed ? Theme.highlightColor : Theme.primaryColor)
+
             onClicked: {
                 // TODO: Delete the discarded photo/video, but how?
                 // QML doesn't support fs actions...
@@ -125,16 +144,9 @@ Dialog {
                 delete_discarded_file()
             }
 
-            anchors {
-                right: parent.horizontalCenter
-                rightMargin: width / 2
-            }
-            enabled: photoPreview.visible
-            visible: photoPreview.visible
-
             Rectangle {
                 anchors.fill: parent
-                radius: Math.min(parent.width, parent.height, width/2, height/2)
+                radius: Math.min(width/2, height/2)
                 color: Theme.rgba(Theme.primaryColor, 0.25)
                 z: -1
             }
@@ -143,23 +155,23 @@ Dialog {
         IconButton {
             id: shareButton
 
-            icon.source: "image://theme/icon-m-accept?" + (pressed
-                  ? Theme.highlightColor
-                  : Theme.primaryColor)
-            onClicked: {
-                dialog.accept()
-            }
-
             anchors {
                 left: parent.horizontalCenter
                 leftMargin: width / 2
             }
             enabled: photoPreview.visible
-            visible: photoPreview.visible
+            visible: enabled
+
+            icon.source: "image://theme/icon-m-accept?"
+                         + (pressed ? Theme.highlightColor : Theme.primaryColor)
+
+            onClicked: {
+                dialog.accept()
+            }
 
             Rectangle {
                 anchors.fill: parent
-                radius: Math.min(parent.width, parent.height, width/2, height/2)
+                radius: Math.min(width/2, height/2)
                 color: Theme.rgba(Theme.primaryColor, 0.25)
                 z: -1
             }
