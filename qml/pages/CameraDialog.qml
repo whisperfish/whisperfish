@@ -19,24 +19,6 @@ Dialog {
 
     onRejected: delete_discarded_file()
 
-    onActiveChanged: {
-        if(active) {
-            camera.stop()
-        }
-        else {
-            camera.start()
-        }
-    }
-
-    onStatusChanged: {
-        if(status === PageStatus.Active) {
-            camera.start()
-        }
-        else {
-            camera.stop()
-        }
-    }
-
     function delete_discarded_file() {
         if(discardedFile.length > 0) {
             ClientWorker.delete_file(discardedFile)
@@ -78,6 +60,7 @@ Dialog {
         z: -1
 
         MouseArea {
+            enabled: !photoPreview.visible
             anchors.fill: parent
             onClicked: {
                 camera.unlock()
@@ -138,7 +121,6 @@ Dialog {
                 photoPreview.visible = false
                 dialog.fileName = ""
                 dialog.fileType = ""
-                camera.start()
                 delete_discarded_file()
             }
 
@@ -159,6 +141,7 @@ Dialog {
 
         IconButton {
             id: shareButton
+
             icon.source: "image://theme/icon-m-accept?" + (pressed
                   ? Theme.highlightColor
                   : Theme.primaryColor)
@@ -185,16 +168,11 @@ Dialog {
     Camera {
         id: camera
 
-        Component.onCompleted: {
-            camera.start()
-            camera.unlock()
-        }
+        cameraState: dialog.active && dialog.status === PageStatus.Active && !photoPreview.visible
+                     ? Camera.ActiveState
+                     : Camera.UnloadedState
 
-        exposure {
-            exposureMode: Camera.ExposureAuto
-
-        }
-
+        exposure.exposureMode: Camera.ExposureAuto
         flash.mode: Camera.FlashOff
 
         imageCapture {
@@ -205,7 +183,6 @@ Dialog {
                 dialog.discardedFile = path
                 dialog.fileType = "image/jpeg"
                 photoPreview.visible = true
-                camera.stop()
             }
         }
     }
