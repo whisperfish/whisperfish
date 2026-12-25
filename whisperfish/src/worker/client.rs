@@ -3264,10 +3264,10 @@ impl Handler<RefreshProfile> for ClientActor {
 
 impl StreamHandler<Result<Incoming, ServiceError>> for ClientActor {
     fn handle(&mut self, msg: Result<Incoming, ServiceError>, ctx: &mut Self::Context) {
-        let (guid, msg) = match msg {
-            Ok(Incoming::Envelope(e)) => {
-                let guid = e.parse_server_guid().expect("server guid set");
-                (guid, e)
+        let (guid, msg, ack) = match msg {
+            Ok(Incoming::Envelope { envelope, ack }) => {
+                let guid = envelope.parse_server_guid().expect("server guid set");
+                (guid, envelope, ack)
             }
             Ok(Incoming::QueueEmpty) => {
                 tracing::debug!("Message queue is empty!");
@@ -3415,13 +3415,15 @@ impl StreamHandler<Result<Incoming, ServiceError>> for ClientActor {
                     tracing::trace!(sender = content.metadata.sender.service_id_string(), "opened envelope");
                 }
 
-                content
+                (content, ack)
             }.instrument(tracing::trace_span!("opening envelope", incoming_address=incoming_address.service_id_string()))
             .into_actor(self)
-            .map(move |content, act, ctx| {
+            .map(move |incoming, act, ctx| {
+                let (content, ack) = incoming;
                 if let Some(content) = content {
                     act.process_envelope(content, ctx);
                 }
+                ack.ack();
 
                 act.initial_queue_process_state
                     .processed_guid(guid);
