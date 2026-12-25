@@ -29,21 +29,23 @@ Dialog {
         id: orientationSensor
         active: Qt.application.active
         onReadingChanged: {
-            if(reading.orientation === OrientationReading.LeftUp) {
+            switch (reading.orientation) {
+            case OrientationReading.LeftUp:
                 camera.metaData.orientation = 180
                 captureView.rotation = 90
-            }
-            else if(reading.orientation === OrientationReading.TopUp) {
+                break
+            case OrientationReading.TopUp:
                 camera.metaData.orientation = 270
                 captureView.rotation = 0
-            }
-            else if(reading.orientation === OrientationReading.RightUp) {
+                break
+            case OrientationReading.RightUp:
                 camera.metaData.orientation = 0
                 captureView.rotation = 270
-            }
-            else if(reading.orientation === OrientationReading.TopDown) {
+                break
+            case OrientationReading.TopDown:
                 camera.metaData.orientation = 90
                 captureView.rotation = 180
+                break
             }
         }
     }
