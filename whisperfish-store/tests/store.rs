@@ -1444,7 +1444,7 @@ async fn various_storage_functions() {
     assert!(storage.fetch_self_recipient().is_none());
 
     config.set_aci(own_aci);
-    config.set_pni(own_pni);
+    config.set_pni(Some(own_pni));
     config.set_tel(own_e164.clone());
     config.set_device_id(*DEFAULT_DEVICE_ID);
 

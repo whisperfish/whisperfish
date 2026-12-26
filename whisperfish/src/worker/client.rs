@@ -3264,10 +3264,10 @@ impl Handler<RefreshProfile> for ClientActor {
 
 impl StreamHandler<Result<Incoming, ServiceError>> for ClientActor {
     fn handle(&mut self, msg: Result<Incoming, ServiceError>, ctx: &mut Self::Context) {
-        let (guid, msg) = match msg {
-            Ok(Incoming::Envelope(e)) => {
-                let guid = e.parse_server_guid().expect("server guid set");
-                (guid, e)
+        let (guid, msg, ack) = match msg {
+            Ok(Incoming::Envelope { envelope, ack }) => {
+                let guid = envelope.parse_server_guid().expect("server guid set");
+                (guid, envelope, ack)
             }
             Ok(Incoming::QueueEmpty) => {
                 tracing::debug!("Message queue is empty!");
@@ -3415,13 +3415,15 @@ impl StreamHandler<Result<Incoming, ServiceError>> for ClientActor {
                     tracing::trace!(sender = content.metadata.sender.service_id_string(), "opened envelope");
                 }
 
-                content
+                (content, ack)
             }.instrument(tracing::trace_span!("opening envelope", incoming_address=incoming_address.service_id_string()))
             .into_actor(self)
-            .map(move |content, act, ctx| {
+            .map(move |incoming, act, ctx| {
+                let (content, ack) = incoming;
                 if let Some(content) = content {
                     act.process_envelope(content, ctx);
                 }
+                ack.ack();
 
                 act.initial_queue_process_state
                     .processed_guid(guid);
@@ -3689,6 +3691,7 @@ pub struct RegisterLinkedResponse {
     pub aci_identity_key_pair: protocol::IdentityKeyPair,
     pub pni_identity_key_pair: protocol::IdentityKeyPair,
     pub profile_key: [u8; 32],
+    pub read_receipts: bool,
 }
 
 impl Handler<RegisterLinked> for ClientActor {
@@ -3768,6 +3771,7 @@ impl Handler<RegisterLinked> for ClientActor {
                                     account_entropy_pool,
                                     // XXX handle backup key
                                     ephemeral_backup_key: _,
+                                    read_receipts,
                                 },
                             ) => {
                                 let aci_identity_key_pair =
@@ -3804,6 +3808,7 @@ impl Handler<RegisterLinked> for ClientActor {
                                     aci_identity_key_pair,
                                     pni_identity_key_pair,
                                     profile_key,
+                                    read_receipts: read_receipts.unwrap_or(false),
                                 });
                             }
                         }
@@ -3820,10 +3825,12 @@ impl Handler<RegisterLinked> for ClientActor {
         Box::pin(
             registration_procedure
                 .into_actor(self)
-                .map(move |result, _act, _ctx| {
+                .map(move |result, act, _ctx| {
                     let response = result?;
+                    act.storage = Some(response.storage.clone());
+                    act.settings
+                        .set_enable_read_receipts(response.read_receipts);
                     tracing::info!("Registration successful");
-                    _act.storage = Some(response.storage.clone());
                     Ok(response)
                 }),
         )

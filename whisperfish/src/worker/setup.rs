@@ -257,7 +257,7 @@ impl SetupWorker {
 
         config.set_tel(reg.phonenumber.clone());
         config.set_aci(reg.service_ids.aci);
-        config.set_pni(reg.service_ids.pni);
+        config.set_pni(Some(reg.service_ids.pni));
         config.set_device_id(reg.device_id);
 
         let profile_key = reg.profile_key;

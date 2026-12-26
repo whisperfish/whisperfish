@@ -163,6 +163,7 @@ impl Handler<LinkDevice> for ClientActor {
             ephemeral_backup_key: None,
             account_entropy_pool,
             media_root_backup_key: None,
+            read_receipts: Some(self.settings.get_enable_read_receipts()),
         };
 
         Box::pin(
