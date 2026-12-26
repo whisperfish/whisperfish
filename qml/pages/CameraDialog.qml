@@ -5,37 +5,18 @@ import QtSensors 5.0
 
 Dialog {
     id: dialog
-    objectName: "cameraDialog"
 
-    allowedOrientations: Orientation.All
     property string fileName: ""
     property string fileType: ""
     property string discardedFile: ""
 
     readonly property string photoPath: SettingsBridge.camera_dir
-    readonly property bool active: Qt.application.active
 
+    objectName: "cameraDialog"
+    allowedOrientations: Orientation.All
     canAccept: fileName.length > 0
 
     onRejected: delete_discarded_file()
-
-    onActiveChanged: {
-        if(active) {
-            camera.stop()
-        }
-        else {
-            camera.start()
-        }
-    }
-
-    onStatusChanged: {
-        if(status === PageStatus.Active) {
-            camera.start()
-        }
-        else {
-            camera.stop()
-        }
-    }
 
     function delete_discarded_file() {
         if(discardedFile.length > 0) {
@@ -46,23 +27,27 @@ Dialog {
 
     OrientationSensor {
         id: orientationSensor
-        active: true
+
+        active: Qt.application.active
+
         onReadingChanged: {
-            if(reading.orientation === OrientationReading.LeftUp) {
+            switch (reading.orientation) {
+            case OrientationReading.LeftUp:
                 camera.metaData.orientation = 180
                 captureView.rotation = 90
-            }
-            else if(reading.orientation === OrientationReading.TopUp) {
+                break
+            case OrientationReading.TopUp:
                 camera.metaData.orientation = 270
                 captureView.rotation = 0
-            }
-            else if(reading.orientation === OrientationReading.RightUp) {
+                break
+            case OrientationReading.RightUp:
                 camera.metaData.orientation = 0
                 captureView.rotation = 270
-            }
-            else if(reading.orientation === OrientationReading.TopDown) {
+                break
+            case OrientationReading.TopDown:
                 camera.metaData.orientation = 90
                 captureView.rotation = 180
+                break
             }
         }
     }
@@ -70,15 +55,19 @@ Dialog {
     // The viewfinder
     VideoOutput {
         id: captureView
-        source: camera
+
+        anchors.centerIn: parent
         width: Screen.width
         height: Screen.height
-        fillMode: VideoOutput.PreserveAspectFit
-        anchors.centerIn: parent
         z: -1
 
+        source: camera
+        fillMode: VideoOutput.PreserveAspectFit
+
         MouseArea {
+            enabled: !photoPreview.visible
             anchors.fill: parent
+
             onClicked: {
                 camera.unlock()
                 camera.searchAndLock()
@@ -88,9 +77,11 @@ Dialog {
 
     Image {
         id: photoPreview
-        anchors.fill: parent
-        fillMode: Image.PreserveAspectFit
+
         visible: false
+        anchors.fill: parent
+
+        fillMode: Image.PreserveAspectFit
 
         // Obey the orientation metadata
         autoTransform: true
@@ -109,16 +100,20 @@ Dialog {
 
         IconButton {
             id: shutterButton
-            icon.source: "image://theme/icon-m-camera?" + (pressed
-                  ? Theme.highlightColor
-                  : Theme.primaryColor)
-            onClicked: camera.imageCapture.captureToLocation(photoPath + "/Photo_" + Qt.formatDateTime(new Date(), "yyyyMMdd_hhmmss") + ".jpg")
+
             anchors.horizontalCenter: parent.horizontalCenter
             enabled: camera.imageCapture.ready && photoPath.length > 0
             visible: !photoPreview.visible
+
+            icon.source: "image://theme/icon-m-camera?" + (pressed
+                         ? Theme.highlightColor
+                         : Theme.primaryColor)
+
+            onClicked: camera.imageCapture.captureToLocation(photoPath + "/Photo_" + Qt.formatDateTime(new Date(), "yyyyMMdd_hhmmss") + ".jpg")
+
             Rectangle {
                 anchors.fill: parent
-                radius: Math.min(parent.width, parent.height, width/2, height/2)
+                radius: Math.min(width/2, height/2)
                 color: Theme.rgba(Theme.primaryColor, 0.25)
                 z: -1
             }
@@ -128,9 +123,17 @@ Dialog {
 
         IconButton {
             id: previewButton
-            icon.source: "image://theme/icon-m-delete?" + (pressed
-                  ? Theme.highlightColor
-                  : Theme.primaryColor)
+
+            anchors {
+                right: parent.horizontalCenter
+                rightMargin: width / 2
+            }
+            enabled: photoPreview.visible
+            visible: enabled
+
+            icon.source: "image://theme/icon-m-delete?"
+                         + (pressed ? Theme.highlightColor : Theme.primaryColor)
+
             onClicked: {
                 // TODO: Delete the discarded photo/video, but how?
                 // QML doesn't support fs actions...
@@ -138,20 +141,12 @@ Dialog {
                 photoPreview.visible = false
                 dialog.fileName = ""
                 dialog.fileType = ""
-                camera.start()
                 delete_discarded_file()
             }
 
-            anchors {
-                right: parent.horizontalCenter
-                rightMargin: width / 2
-            }
-            enabled: photoPreview.visible
-            visible: photoPreview.visible
-
             Rectangle {
                 anchors.fill: parent
-                radius: Math.min(parent.width, parent.height, width/2, height/2)
+                radius: Math.min(width/2, height/2)
                 color: Theme.rgba(Theme.primaryColor, 0.25)
                 z: -1
             }
@@ -159,23 +154,24 @@ Dialog {
 
         IconButton {
             id: shareButton
-            icon.source: "image://theme/icon-m-accept?" + (pressed
-                  ? Theme.highlightColor
-                  : Theme.primaryColor)
-            onClicked: {
-                dialog.accept()
-            }
 
             anchors {
                 left: parent.horizontalCenter
                 leftMargin: width / 2
             }
             enabled: photoPreview.visible
-            visible: photoPreview.visible
+            visible: enabled
+
+            icon.source: "image://theme/icon-m-accept?"
+                         + (pressed ? Theme.highlightColor : Theme.primaryColor)
+
+            onClicked: {
+                dialog.accept()
+            }
 
             Rectangle {
                 anchors.fill: parent
-                radius: Math.min(parent.width, parent.height, width/2, height/2)
+                radius: Math.min(width/2, height/2)
                 color: Theme.rgba(Theme.primaryColor, 0.25)
                 z: -1
             }
@@ -185,16 +181,13 @@ Dialog {
     Camera {
         id: camera
 
-        Component.onCompleted: {
-            camera.start()
-            camera.unlock()
-        }
+        cameraState: Qt.application.active
+                     && dialog.status === PageStatus.Active
+                     && !photoPreview.visible
+                        ? Camera.ActiveState
+                        : Camera.UnloadedState
 
-        exposure {
-            exposureMode: Camera.ExposureAuto
-
-        }
-
+        exposure.exposureMode: Camera.ExposureAuto
         flash.mode: Camera.FlashOff
 
         imageCapture {
@@ -205,7 +198,6 @@ Dialog {
                 dialog.discardedFile = path
                 dialog.fileType = "image/jpeg"
                 photoPreview.visible = true
-                camera.stop()
             }
         }
     }
