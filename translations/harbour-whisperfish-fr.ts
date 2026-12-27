@@ -52,7 +52,7 @@
         <source>%1 and %n others are typing</source>
         <extracomment>Text shown when three or more persons are typing</extracomment>
         <translation>
-            <numerusform>%1 et %n autres écrivent</numerusform>
+            <numerusform>%1 ou %n autre écrit</numerusform>
             <numerusform>%1 et %n autres écrivent</numerusform>
         </translation>
     </message>
@@ -1465,7 +1465,7 @@ Settings page share contacts</extracomment>
         <location filename="../qml/pages/Settings.qml" line="233"/>
         <source>Resize images larger than 2048 pixels in width or height or over 1.5MB in size.</source>
         <extracomment>Settings page, standard (medium) attachment quality description</extracomment>
-        <translation>Redimensionner les images de plus de 2048 pixels de largeur ou hauteur ou d&apos;une taille de supérieure à 1.5MB</translation>
+        <translation>Redimensionner les images de plus de 2048 pixels de largeur ou hauteur ou d&apos;une taille de supérieure à 1.5MB.</translation>
     </message>
     <message id="whisperfish-settings-attachment-quality-low-text">
         <location filename="../qml/pages/Settings.qml" line="239"/>
@@ -3115,7 +3115,7 @@ Settings page share contacts</extracomment>
         <location filename="../qml/pages/TestCaptchaPage.qml" line="56"/>
         <source>Captcha token received!</source>
         <extracomment>Captcha test successful message</extracomment>
-        <translation>Jeton CAPTCHA reçu&#xa0;!</translation>
+        <translation>Jeton CAPTCHA reçu&#x202f;!</translation>
     </message>
     <message id="whisperfish-start-test-button-label">
         <location filename="../qml/pages/TestCaptchaPage.qml" line="80"/>
@@ -3205,7 +3205,7 @@ Settings page share contacts</extracomment>
         <location filename="../qml/components/ExpiringMessagesComboBox.qml" line="107"/>
         <source>Other</source>
         <extracomment>Disappearing messages: custom duration</extracomment>
-        <translation>Disparition des messages: durée personnalisée</translation>
+        <translation>Disparition des messages&#xa0;: durée personnalisée</translation>
     </message>
     <message id="whisperfish-disappearing-messages-amount">
         <location filename="../qml/components/ExpiringMessagesComboBox.qml" line="152"/>
@@ -3224,8 +3224,8 @@ Settings page share contacts</extracomment>
         <source>seconds</source>
         <extracomment>Time unit: seconds</extracomment>
         <translation>
-            <numerusform>Unité de temps: seconde</numerusform>
-            <numerusform>Unité de temps: secondes</numerusform>
+            <numerusform>Unité de temps&#xa0;: seconde</numerusform>
+            <numerusform>Unité de temps&#xa0;: secondes</numerusform>
         </translation>
     </message>
     <message id="whisperfish-units-minutes" numerus="yes">
@@ -3233,8 +3233,8 @@ Settings page share contacts</extracomment>
         <source>minutes</source>
         <extracomment>Time unit: minutes</extracomment>
         <translation>
-            <numerusform>Unité de temps: minute</numerusform>
-            <numerusform>Unité de temps: minutes</numerusform>
+            <numerusform>Unité de temps&#xa0;: minute</numerusform>
+            <numerusform>Unité de temps&#xa0;: minutes</numerusform>
         </translation>
     </message>
     <message id="whisperfish-units-hours" numerus="yes">
@@ -3242,8 +3242,8 @@ Settings page share contacts</extracomment>
         <source>hours</source>
         <extracomment>Time unit: hours</extracomment>
         <translation>
-            <numerusform>Unité de temps: heure</numerusform>
-            <numerusform>Unité de temps: heures</numerusform>
+            <numerusform>Unité de temps&#xa0;: heure</numerusform>
+            <numerusform>Unité de temps&#xa0;: heures</numerusform>
         </translation>
     </message>
     <message id="whisperfish-units-days" numerus="yes">
@@ -3251,8 +3251,8 @@ Settings page share contacts</extracomment>
         <source>days</source>
         <extracomment>Time unit: days</extracomment>
         <translation>
-            <numerusform>Unité de temps: jour</numerusform>
-            <numerusform>Unité de temps: jours</numerusform>
+            <numerusform>Unité de temps&#xa0;: jour</numerusform>
+            <numerusform>Unité de temps&#xa0;: jours</numerusform>
         </translation>
     </message>
     <message id="whisperfish-units-weeks" numerus="yes">
@@ -3260,8 +3260,8 @@ Settings page share contacts</extracomment>
         <source>weeks</source>
         <extracomment>Time unit: weeks</extracomment>
         <translation>
-            <numerusform>Unité de temps: semaine</numerusform>
-            <numerusform>Unité de temps: semaines</numerusform>
+            <numerusform>semaine</numerusform>
+            <numerusform>semaines</numerusform>
         </translation>
     </message>
     <message id="whisperfish-link-contact-page-title">
