@@ -7,7 +7,7 @@
         <location filename="../qml/cover/CoverPage.qml" line="251"/>
         <source>Unknown service message</source>
         <extracomment>Placeholder for service message without message string</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Message de service inconnu</translation>
     </message>
     <message id="whisperfish-session-has-attachment">
         <location filename="../qml/cover/CoverPage.qml" line="267"/>
@@ -51,9 +51,9 @@
         <location filename="../qml/components/ConversationPageHeader.qml" line="81"/>
         <source>%1 and %n others are typing</source>
         <extracomment>Text shown when three or more persons are typing</extracomment>
-        <translation type="unfinished">
+        <translation>
             <numerusform>%1 et %n autres écrivent</numerusform>
-            <numerusform></numerusform>
+            <numerusform>%1 et %n autres écrivent</numerusform>
         </translation>
     </message>
     <message id="whisperfish-session-note-to-self">
@@ -139,13 +139,13 @@
         <location filename="../qml/harbour-whisperfish-main.qml" line="522"/>
         <source>Mark as read</source>
         <extracomment>Notification action: mark message as read</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Marquer comme lu</translation>
     </message>
     <message id="whisperfish-notification-reply_to_message">
         <location filename="../qml/harbour-whisperfish-main.qml" line="532"/>
         <source>Reply</source>
         <extracomment>Notification action: Reply to (i.e. quote) the message</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Répondre</translation>
     </message>
     <message id="whisperfish-fatal-error-setup-client">
         <location filename="../qml/harbour-whisperfish-main.qml" line="633"/>
@@ -212,7 +212,7 @@
         <location filename="../qml/pages/MainPage.qml" line="212"/>
         <source>No matching conversations</source>
         <extracomment>No conversations matched the search text</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Aucune conversations correspondantes</translation>
     </message>
     <message id="whisperfish-session-section-pinned">
         <location filename="../qml/pages/MainPage.qml" line="236"/>
@@ -788,7 +788,7 @@
         <location filename="../qml/pages/LinkedDevices.qml" line="74"/>
         <source>Primary device</source>
         <extracomment>The nameless primary device in linked devices list</extracomment>
-        <translation type="unfinished">Appareil principal</translation>
+        <translation>Appareil principal</translation>
     </message>
     <message id="whisperfish-secondary-device-name">
         <location filename="../qml/pages/LinkedDevices.qml" line="78"/>
@@ -847,7 +847,7 @@
         <location filename="../qml/pages/MainPage.qml" line="342"/>
         <source>Search conversations</source>
         <extracomment>Placeholder for the conversation search field</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Rechercher dans conversations</translation>
     </message>
     <message id="whisperfish-update-reminder-summary">
         <location filename="../qml/pages/MainPage.qml" line="504"/>
@@ -877,7 +877,7 @@
         <location filename="../qml/pages/MainPage.qml" line="86"/>
         <source>New conversation</source>
         <extracomment>Whisperfish main menu item: start a conversation by username/QR</extracomment>
-        <translation type="unfinished">Création de la conversation</translation>
+        <translation>Création de la conversation</translation>
     </message>
     <message id="whisperfish-settings-menu">
         <location filename="../qml/pages/MainPage.qml" line="107"/>
@@ -901,7 +901,7 @@
         <source>Loading messages</source>
         <oldsource>Synchronizing</oldsource>
         <extracomment>Whisperfish connection status message</extracomment>
-        <translation type="unfinished">Synchronisation</translation>
+        <translation>Synchronisation des messages</translation>
     </message>
     <message id="whisperfish-registration-required-message">
         <location filename="../qml/pages/MainPage.qml" line="204"/>
@@ -998,7 +998,7 @@
         <location filename="../qml/pages/NewGroup.qml" line="75"/>
         <source>Members</source>
         <extracomment>Summary of all selected recipients, e.g. &quot;Bob, Jane, 75553243&quot;</extracomment>
-        <translation type="unfinished">Membres</translation>
+        <translation>Membres</translation>
     </message>
     <message id="whisperfish-error-invalid-group-members">
         <location filename="../qml/pages/NewGroup.qml" line="108"/>
@@ -1046,7 +1046,7 @@
         <location filename="../qml/pages/NewMessage.qml" line="120"/>
         <source>Recipient</source>
         <extracomment>Summary of all selected recipients, e.g. &quot;Bob, Jane, 75553243&quot;</extracomment>
-        <translation type="unfinished">Destinataire</translation>
+        <translation>Destinataire</translation>
     </message>
     <message id="whisperfish-error-invalid-recipient">
         <location filename="../qml/pages/NewMessage.qml" line="175"/>
@@ -1285,7 +1285,7 @@ Settings page share contacts</extracomment>
         <source>Signal has requested an additional captcha from you. Complete the captcha in order to restore the ability to send messages.</source>
         <oldsource>Signal has requested additional capcha from you. Continue the captcha in order to restore ability to send messages.</oldsource>
         <extracomment>Signal has requested additional captcha description</extracomment>
-        <translation type="unfinished">Signal a demandé un capcha supplémentaire de votre part. Continuez le captcha afin de restaurer la capacité d&apos;envoyer des messages.</translation>
+        <translation>Signal a demandé un capcha supplémentaire de votre part. Complétez le captcha afin de restaurer la capacité d&apos;envoyer des messages.</translation>
     </message>
     <message id="whisperfish-captcha-requested-try-again">
         <location filename="../qml/pages/ProofSubmitPage.qml" line="45"/>
@@ -1440,45 +1440,45 @@ Settings page share contacts</extracomment>
         <location filename="../qml/pages/Settings.qml" line="213"/>
         <source>Image attachments quality</source>
         <extracomment>Settings page scale image attachments</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Qualité des images attachées</translation>
     </message>
     <message id="whisperfish-settings-attachment-quality-high-text">
         <location filename="../qml/pages/Settings.qml" line="221"/>
         <source>High</source>
         <extracomment>Settings page, use high attachment quality</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Haute</translation>
     </message>
     <message id="whisperfish-settings-attachment-quality-high-description">
         <location filename="../qml/pages/Settings.qml" line="224"/>
         <source>Resize images larger than 4096 pixels in width or height or 3.0MB in size. Increases data usage over standard quality.</source>
         <oldsource>Resize images larger than 4096 pixels in width or height or 3.0MB in size. Using this increases data usage.</oldsource>
         <extracomment>Settings page, high attachment quality description</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Diminuer la taille des images plus grandes que 4096 pixels en largeur ou en hauteur ou 3 Mb en taille. Augmente l&apos;utilisation des données par rapport à la qualité standard.</translation>
     </message>
     <message id="whisperfish-settings-attachment-quality-standard-text">
         <location filename="../qml/pages/Settings.qml" line="230"/>
         <source>Standard</source>
         <extracomment>Settings page, use standard (medium) attachment quality</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Standard</translation>
     </message>
     <message id="whisperfish-settings-attachment-quality-standard-description">
         <location filename="../qml/pages/Settings.qml" line="233"/>
         <source>Resize images larger than 2048 pixels in width or height or over 1.5MB in size.</source>
         <extracomment>Settings page, standard (medium) attachment quality description</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Redimensionner les images de plus de 2048 pixels de largeur ou hauteur ou d&apos;une taille de supérieure à 1.5MB</translation>
     </message>
     <message id="whisperfish-settings-attachment-quality-low-text">
         <location filename="../qml/pages/Settings.qml" line="239"/>
         <source>Low</source>
         <extracomment>Settings page, use low attachment quality</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Basse</translation>
     </message>
     <message id="whisperfish-settings-attachment-quality-low-description">
         <location filename="../qml/pages/Settings.qml" line="242"/>
         <source>Resize images larger than 2048 pixels in width or height or 1.0MB in size. Recommended for low memory devices or for minimizing data usage.</source>
         <oldsource>Resize images larger than 2048 pixels in width or height or 1.0MB in size. Recommened for low memory devices or minimizing data usage.</oldsource>
         <extracomment>Settings page, low attachment quality description</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Diminuer la taille des images plus grandes que 2048 pixels en largeur ou hauteur, ou 1 Mb en taille. Recommandé pour les appareils à faible mémoire ou pour minimiser l&apos;utilisation des données.</translation>
     </message>
     <message id="whisperfish-settings-save-attachments">
         <location filename="../qml/pages/Settings.qml" line="254"/>
@@ -1616,7 +1616,7 @@ Settings page share contacts</extracomment>
         <location filename="../qml/pages/Settings.qml" line="639"/>
         <source>Voice note codec</source>
         <extracomment>Voice note codec (dependeing on gstreamer version)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Codec de note vocale</translation>
     </message>
     <message id="whisperfish-settings-enable-background-mode">
         <location filename="../qml/pages/Settings.qml" line="490"/>
@@ -2027,7 +2027,7 @@ Settings page share contacts</extracomment>
         <location filename="../qml/pages/RecipientProfilePage.qml" line="264"/>
         <source>Username</source>
         <extracomment>Profile username field</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Nom d&apos;utilisateur</translation>
     </message>
     <message id="whisperfish-profile-about">
         <location filename="../qml/pages/ProfilePage.qml" line="291"/>
@@ -2250,7 +2250,7 @@ Settings page share contacts</extracomment>
         <location filename="../qml/pages/Settings.qml" line="643"/>
         <source>Incompatible with Signal iOS</source>
         <extracomment>Short warning note that the voice note is being recorded in Opus format</extracomment>
-        <translation type="unfinished">Incompatible avec Signal iOS</translation>
+        <translation>Incompatible avec Signal iOS</translation>
     </message>
     <message id="whisperfish-chat-input-attachment-label" numerus="yes">
         <location filename="../qml/components/ChatTextInput.qml" line="303"/>
@@ -2668,13 +2668,13 @@ Settings page share contacts</extracomment>
         <location filename="../qml/delegates/ServiceMessageDelegate.qml" line="245"/>
         <source>Group was terminated by %1</source>
         <extracomment>Group change: group was terminated by someone else (%1)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Le groupe a été terminé par %1</translation>
     </message>
     <message id="whisperfish-service-message-group-self-termination">
         <location filename="../qml/delegates/ServiceMessageDelegate.qml" line="248"/>
         <source>You terminated the group</source>
         <extracomment>Group change: group was terminated by the user</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Vous avez fermé le groupe</translation>
     </message>
     <message id="whisperfish-service-message-group-change-title">
         <location filename="../qml/delegates/ServiceMessageDelegate.qml" line="252"/>
@@ -2748,7 +2748,7 @@ Settings page share contacts</extracomment>
         <location filename="../qml/delegates/ServiceMessageDelegate.qml" line="331"/>
         <source>Contact cards can&apos;t yet be supported</source>
         <extracomment>Message with a contact card</extracomment>
-        <translation type="unfinished">Les fiches de contact ne sont pas encore prises en charge</translation>
+        <translation>Les fiches de contact ne sont pas encore prises en charge</translation>
     </message>
     <message id="whisperfish-service-message-not-supported">
         <location filename="../qml/delegates/ServiceMessageDelegate.qml" line="337"/>
@@ -2952,7 +2952,7 @@ Settings page share contacts</extracomment>
         <source>Do you want to register Whisperfish as primariy device or link it as secondary device to an existing Signal app?</source>
         <oldsource>Do you want to register whisperfish as primariy device or link it as secondary device to an existing signal app?</oldsource>
         <extracomment>registration type prompt text</extracomment>
-        <translation type="unfinished">Voulez-vous enregistrer Whisperfish en tant qu&apos;appareil principal ou le lier en tant qu&apos;appareil secondaire à une application Signal existante&#xa0;?</translation>
+        <translation>Voulez-vous enregistrer Whisperfish en tant qu&apos;appareil principal ou le lier en tant qu&apos;appareil secondaire à une application Signal existante&#x202f;?</translation>
     </message>
     <message id="whisperfish-register-primary-button-label">
         <location filename="../qml/pages/SetupRegistrationTypePage.qml" line="50"/>
@@ -3023,49 +3023,49 @@ Settings page share contacts</extracomment>
         <location filename="../qml/pages/CreateConversationPage.qml" line="47"/>
         <source>Usernames don&apos;t start with @.</source>
         <extracomment>Live validation hint for a leading @</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Les noms d&apos;utilisateur ne peuvent commencer par @.</translation>
     </message>
     <message id="whisperfish-username-format-hint">
         <location filename="../qml/pages/CreateConversationPage.qml" line="51"/>
         <source>Enter a username (e.g. johndoe.99) or a signal.me link.</source>
         <extracomment>Live validation hint when the entered text is neither a username nor a link</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Entrer un nom d&apos;utilisateur (par exemple jeandupont.99) or un lien signal.me.</translation>
     </message>
     <message id="whisperfish-username-not-found-text">
         <location filename="../qml/pages/CreateConversationPage.qml" line="81"/>
         <source>%1 is not a Signal user. Make sure you&apos;ve entered the complete username.</source>
         <extracomment>Username lookup completed but no account matched</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 n&apos;est pas un utilisateur de Signal. Soyez sûr que vous avez entré le nom d&apos;utilisateur complet.</translation>
     </message>
     <message id="whisperfish-username-resolver-unavailable-text">
         <location filename="../qml/pages/CreateConversationPage.qml" line="85"/>
         <source>Not ready yet. Please try again in a moment.</source>
         <extracomment>Username resolver actor not available (boot-window race)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Pas encore prêt. Veuillez essayer dans un moment, s&apos;il vous plaît.</translation>
     </message>
     <message id="whisperfish-username-lookup-failed-text">
         <location filename="../qml/pages/CreateConversationPage.qml" line="89"/>
         <source>Couldn&apos;t look up this username or link.</source>
         <extracomment>Username lookup failed for a generic reason (network / malformed link)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Ce nom d&apos;utilisateur ou lien n&apos;a pas pu être trouvé.</translation>
     </message>
     <message id="whisperfish-username-scan-qr-menu">
         <location filename="../qml/pages/CreateConversationPage.qml" line="127"/>
         <source>Scan QR code</source>
         <extracomment>Pull-down menu item to scan a username-link QR code</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Scanner un code QR</translation>
     </message>
     <message id="whisperfish-username-clear-menu">
         <location filename="../qml/pages/CreateConversationPage.qml" line="134"/>
         <source>Clear</source>
         <extracomment>Pull-down menu item to clear the current query and retry</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Effacer</translation>
     </message>
     <message id="whisperfish-new-conversation-title">
         <location filename="../qml/pages/CreateConversationPage.qml" line="153"/>
         <source>New conversation</source>
         <extracomment>Page header title when a new conversation is being created</extracomment>
-        <translation type="unfinished">Création de la conversation</translation>
+        <translation>Création de la conversation</translation>
     </message>
     <message id="whisperfish-creating-conversation-title">
         <source>New conversation</source>
@@ -3077,25 +3077,25 @@ Settings page share contacts</extracomment>
         <location filename="../qml/pages/CreateConversationPage.qml" line="157"/>
         <source>Creating conversation</source>
         <extracomment>Repeat of the title in the header description when a name is known</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Conversation en cours de création</translation>
     </message>
     <message id="whisperfish-username-instructions">
         <location filename="../qml/pages/CreateConversationPage.qml" line="170"/>
         <source>Enter a Signal username (like johndoe.99) or paste a signal.me link to start a conversation. You can also scan a QR code from the pull-down menu.</source>
         <extracomment>Instructional text on the empty create-conversation page</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Entrer un nom d&apos;utilisateur de Signal (comme JeanDupont.99) ou coller un lien signal.me pour démarrer une conversation. Vous pouvez aussi scanner un code QR à partir du menu tiré du haut.</translation>
     </message>
     <message id="whisperfish-username-query-placeholder">
         <location filename="../qml/pages/CreateConversationPage.qml" line="179"/>
         <source>Username or signal.me link</source>
         <extracomment>Placeholder for the username/link entry field</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Nom d&apos;utilisateur ou lien signal.me</translation>
     </message>
     <message id="whisperfish-username-query-label">
         <location filename="../qml/pages/CreateConversationPage.qml" line="182"/>
         <source>Username</source>
         <extracomment>Label for the username/link entry field</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Nom d&apos;utilisateur</translation>
     </message>
     <message id="whisperfish-captcha-test-title">
         <location filename="../qml/pages/TestCaptchaPage.qml" line="15"/>
@@ -3304,64 +3304,64 @@ Settings page share contacts</extracomment>
         <location filename="../qml/pages/RenameDevicePage.qml" line="30"/>
         <source>New device name</source>
         <extracomment>Short description for rename device input field</extracomment>
-        <translation type="unfinished">Nouveau nom d&apos;appareil</translation>
+        <translation>Nouveau nom d&apos;appareil</translation>
     </message>
     <message id="whisperfish-rename-device-input-desc">
         <location filename="../qml/pages/RenameDevicePage.qml" line="33"/>
         <source>Rename device &quot;%1&quot;</source>
         <extracomment>Description for rename device input field</extracomment>
-        <translation type="unfinished">Renommer l&apos;appareil «%1»</translation>
+        <translation>Renommer l&apos;appareil «%1»</translation>
     </message>
     <message id="whisperfish-search-title">
         <location filename="../qml/pages/SearchPage.qml" line="46"/>
         <source>Message search</source>
         <extracomment>Search page title</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Rechercher message</translation>
     </message>
     <message id="whisperfish-search-field-label">
         <location filename="../qml/pages/SearchPage.qml" line="77"/>
         <source>Search messages by text</source>
         <extracomment>Search field default text</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Rechercher messages via texte</translation>
     </message>
     <message id="whisperfish-search-field-desc" numerus="yes">
         <location filename="../qml/pages/SearchPage.qml" line="80"/>
         <source>%n match(es)</source>
         <extracomment>Search field description</extracomment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n correspondance(s)</numerusform>
+            <numerusform>%n correspondance(s)</numerusform>
         </translation>
     </message>
     <message id="whisperfish-search-select-session">
         <location filename="../qml/pages/SearchPage.qml" line="120"/>
         <source>Search from conversation</source>
         <extracomment>Search page, select session to search from, or all</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Recherche dans les conversations</translation>
     </message>
     <message id="whisperfish-search-from-all">
         <location filename="../qml/pages/SearchPage.qml" line="126"/>
         <source>All conversations</source>
         <extracomment>Search page, search from all conversations</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Toutes les conversations</translation>
     </message>
     <message id="whisperfish-search-results-label">
         <location filename="../qml/pages/SearchPage.qml" line="270"/>
         <source>No messages</source>
         <extracomment>Search results placeholder text</extracomment>
-        <translation type="unfinished">Aucun message</translation>
+        <translation>Aucun message</translation>
     </message>
     <message id="whisperfish-username-qr-scan-title">
         <location filename="../qml/pages/UsernameQrScannerPage.qml" line="26"/>
         <source>Scan username link</source>
         <extracomment>QR scanner page title</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Scanner le lien du nom d&apos;utilisateur</translation>
     </message>
     <message id="whisperfish-username-qr-camera-starting">
         <location filename="../qml/pages/UsernameQrScannerPage.qml" line="77"/>
         <source>Starting camera…</source>
         <extracomment>Hint shown while the camera is starting up</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Démarrage de la caméra …</translation>
     </message>
 </context>
 </TS>
