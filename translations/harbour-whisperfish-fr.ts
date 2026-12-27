@@ -3310,13 +3310,13 @@ Settings page share contacts</extracomment>
         <location filename="../qml/pages/RenameDevicePage.qml" line="33"/>
         <source>Rename device &quot;%1&quot;</source>
         <extracomment>Description for rename device input field</extracomment>
-        <translation>Renommer l&apos;appareil «%1»</translation>
+        <translation>Renommer l&apos;appareil &quot;%1&quot;</translation>
     </message>
     <message id="whisperfish-search-title">
         <location filename="../qml/pages/SearchPage.qml" line="46"/>
         <source>Message search</source>
         <extracomment>Search page title</extracomment>
-        <translation>Rechercher message</translation>
+        <translation>Recherche de message</translation>
     </message>
     <message id="whisperfish-search-field-label">
         <location filename="../qml/pages/SearchPage.qml" line="77"/>
@@ -3329,15 +3329,15 @@ Settings page share contacts</extracomment>
         <source>%n match(es)</source>
         <extracomment>Search field description</extracomment>
         <translation>
-            <numerusform>%n correspondance(s)</numerusform>
-            <numerusform>%n correspondance(s)</numerusform>
+            <numerusform>%n trouvé</numerusform>
+            <numerusform>%n trouvés</numerusform>
         </translation>
     </message>
     <message id="whisperfish-search-select-session">
         <location filename="../qml/pages/SearchPage.qml" line="120"/>
         <source>Search from conversation</source>
         <extracomment>Search page, select session to search from, or all</extracomment>
-        <translation>Recherche dans les conversations</translation>
+        <translation>Rechercher à partir d&apos;une conversation</translation>
     </message>
     <message id="whisperfish-search-from-all">
         <location filename="../qml/pages/SearchPage.qml" line="126"/>
