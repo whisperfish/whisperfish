@@ -312,10 +312,11 @@ Page {
                 readOnly: true
                 text: {
                     "J. Lavoie" + "\n" +
+                    "Thomas Rouyer" + "\n" +
                     "Alexander Schlarb" + "\n" +
                     "Bérenger" + "\n" +
                     "Eric" + "\n" +
-                    "Thomas Rouyer" + "\n" +
+                    "Jean-Etienne Poirrier" + "\n" +
                     "Antoine BEAUJOT" + "\n" +
                     "Nathan" + "\n" +
                     "Thibaut Vandervelden" + "\n" +
