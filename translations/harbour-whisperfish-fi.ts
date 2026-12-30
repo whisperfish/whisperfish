@@ -7,7 +7,7 @@
         <location filename="../qml/cover/CoverPage.qml" line="251"/>
         <source>Unknown service message</source>
         <extracomment>Placeholder for service message without message string</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Tuntematon palveluviesti</translation>
     </message>
     <message id="whisperfish-session-has-attachment">
         <location filename="../qml/cover/CoverPage.qml" line="267"/>
@@ -674,7 +674,7 @@
         <location filename="../qml/pages/MainPage.qml" line="342"/>
         <source>Search conversations</source>
         <extracomment>Placeholder for the conversation search field</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Etsi keskusteluja</translation>
     </message>
     <message id="whisperfish-update-reminder-summary">
         <location filename="../qml/pages/MainPage.qml" line="504"/>
@@ -753,7 +753,7 @@
         <location filename="../qml/pages/MainPage.qml" line="212"/>
         <source>No matching conversations</source>
         <extracomment>No conversations matched the search text</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Ei vastaavia keskusteluja</translation>
     </message>
     <message id="whisperfish-no-messages-hint-text-237">
         <location filename="../qml/pages/MainPage.qml" line="222"/>
@@ -1105,7 +1105,7 @@
         <location filename="../qml/pages/NewMessage.qml" line="120"/>
         <source>Recipient</source>
         <extracomment>Summary of all selected recipients, e.g. &quot;Bob, Jane, 75553243&quot;</extracomment>
-        <translation type="unfinished">Vastaanottaja</translation>
+        <translation>Vastaanottaja</translation>
     </message>
     <message id="whisperfish-new-group-title">
         <location filename="../qml/pages/NewGroup.qml" line="40"/>
@@ -1135,7 +1135,7 @@
         <location filename="../qml/pages/NewGroup.qml" line="75"/>
         <source>Members</source>
         <extracomment>Summary of all selected recipients, e.g. &quot;Bob, Jane, 75553243&quot;</extracomment>
-        <translation type="unfinished">Jäsenet</translation>
+        <translation>Jäsenet</translation>
     </message>
     <message id="whisperfish-new-message-recipient">
         <location filename="../qml/pages/NewMessage.qml" line="116"/>
@@ -1385,7 +1385,7 @@ Settings page share contacts</extracomment>
         <source>Signal has requested an additional captcha from you. Complete the captcha in order to restore the ability to send messages.</source>
         <oldsource>Signal has requested additional capcha from you. Continue the captcha in order to restore ability to send messages.</oldsource>
         <extracomment>Signal has requested additional captcha description</extracomment>
-        <translation type="unfinished">Signal vaati sinulta lisävarmistuksen. Suorita pyydetty captcha-varmistus, jonka jälkeen voit jälleen lähettää viestejä.</translation>
+        <translation>Signal vaati sinulta lisävarmistuksen. Suorita pyydetty captcha-varmistus, jonka jälkeen voit jälleen lähettää viestejä.</translation>
     </message>
     <message id="whisperfish-captcha-requested-try-again">
         <location filename="../qml/pages/ProofSubmitPage.qml" line="45"/>
@@ -1561,7 +1561,7 @@ Settings page share contacts</extracomment>
         <source>Resize images larger than 4096 pixels in width or height or 3.0MB in size. Increases data usage over standard quality.</source>
         <oldsource>Resize images larger than 4096 pixels in width or height or 3.0MB in size. Using this increases data usage.</oldsource>
         <extracomment>Settings page, high attachment quality description</extracomment>
-        <translation type="unfinished">Pienennä kuvat joiden korkeus tai leveys ylittää 4096 pikseliä tai koko ylittää 3,0MB. Tämä käyttää eniten dataa.</translation>
+        <translation>Pienennä kuvat joiden korkeus tai leveys ylittää 4096 pikseliä tai koko ylittää 3,0MB. Tämä käyttää eniten dataa.</translation>
     </message>
     <message id="whisperfish-settings-attachment-quality-standard-text">
         <location filename="../qml/pages/Settings.qml" line="230"/>
@@ -1586,7 +1586,7 @@ Settings page share contacts</extracomment>
         <source>Resize images larger than 2048 pixels in width or height or 1.0MB in size. Recommended for low memory devices or for minimizing data usage.</source>
         <oldsource>Resize images larger than 2048 pixels in width or height or 1.0MB in size. Recommened for low memory devices or minimizing data usage.</oldsource>
         <extracomment>Settings page, low attachment quality description</extracomment>
-        <translation type="unfinished">Pienennä kuvat joiden korkeus tai leveys ylittää 2048 pikseliä tai koko ylittää 1,0MB. Tämä käyttää vähiten dataa. Suositellaan laitteille joissa on vähän muistia.</translation>
+        <translation>Pienennä kuvat joiden korkeus tai leveys ylittää 2048 pikseliä tai koko ylittää 1,0MB. Tämä käyttää vähiten dataa. Suositellaan laitteille joissa on vähän muistia.</translation>
     </message>
     <message id="whisperfish-settings-save-attachments">
         <location filename="../qml/pages/Settings.qml" line="254"/>
@@ -2675,13 +2675,13 @@ Settings page share contacts</extracomment>
         <location filename="../qml/delegates/ServiceMessageDelegate.qml" line="245"/>
         <source>Group was terminated by %1</source>
         <extracomment>Group change: group was terminated by someone else (%1)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 lakkautti ryhmän</translation>
     </message>
     <message id="whisperfish-service-message-group-self-termination">
         <location filename="../qml/delegates/ServiceMessageDelegate.qml" line="248"/>
         <source>You terminated the group</source>
         <extracomment>Group change: group was terminated by the user</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Lakkautit ryhmän</translation>
     </message>
     <message id="whisperfish-service-message-group-change-title">
         <location filename="../qml/delegates/ServiceMessageDelegate.qml" line="252"/>
@@ -2959,7 +2959,7 @@ Settings page share contacts</extracomment>
         <source>Do you want to register Whisperfish as primariy device or link it as secondary device to an existing Signal app?</source>
         <oldsource>Do you want to register whisperfish as primariy device or link it as secondary device to an existing signal app?</oldsource>
         <extracomment>registration type prompt text</extracomment>
-        <translation type="unfinished">Haluatko rekisteröidä Whisperfishin päälaitteeksi puhelinnumerolla, vai linkittää sen laitteeksi olemassaolevan Signal-tiliin?</translation>
+        <translation>Haluatko rekisteröidä Whisperfishin päälaitteeksi puhelinnumerolla, vai linkittää sen lisälaitteeksi olemassaolevan Signal-tiliin?</translation>
     </message>
     <message id="whisperfish-register-primary-button-label">
         <location filename="../qml/pages/SetupRegistrationTypePage.qml" line="50"/>
@@ -3337,7 +3337,7 @@ Settings page share contacts</extracomment>
         <extracomment>Search field description</extracomment>
         <translation>
             <numerusform>%n osuma</numerusform>
-            <numerusform>%s osumaa</numerusform>
+            <numerusform>%n osumaa</numerusform>
         </translation>
     </message>
     <message id="whisperfish-search-select-session">
